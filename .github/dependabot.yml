@@ -1,0 +1,7071 @@
+version: 2
+updates:
+  - package-ecosystem: docker
+    directory: /.clusterfuzzlite
+    schedule:
+      interval: daily
+
+  - package-ecosystem: github-actions
+    directory: /
+    schedule:
+      interval: daily
+
+  - package-ecosystem: bundler
+    directory: /docs
+    schedule:
+      interval: daily
+
+  - package-ecosystem: docker
+    directory: /infra/base-images/base-builder-fuzzbench
+    schedule:
+      interval: daily
+
+  - package-ecosystem: docker
+    directory: /infra/base-images/base-builder-go
+    schedule:
+      interval: daily
+
+  - package-ecosystem: docker
+    directory: /infra/base-images/base-builder-javascript
+    schedule:
+      interval: daily
+
+  - package-ecosystem: docker
+    directory: /infra/base-images/base-builder-jvm
+    schedule:
+      interval: daily
+
+  - package-ecosystem: docker
+    directory: /infra/base-images/base-builder-python
+    schedule:
+      interval: daily
+
+  - package-ecosystem: docker
+    directory: /infra/base-images/base-builder-ruby
+    schedule:
+      interval: daily
+
+  - package-ecosystem: docker
+    directory: /infra/base-images/base-builder-rust
+    schedule:
+      interval: daily
+
+  - package-ecosystem: docker
+    directory: /infra/base-images/base-builder-swift
+    schedule:
+      interval: daily
+
+  - package-ecosystem: docker
+    directory: /infra/base-images/base-builder
+    schedule:
+      interval: daily
+
+  - package-ecosystem: gomod
+    directory: /infra/base-images/base-builder/jcc
+    schedule:
+      interval: daily
+
+  - package-ecosystem: docker
+    directory: /infra/base-images/base-clang
+    schedule:
+      interval: daily
+
+  - package-ecosystem: docker
+    directory: /infra/base-images/base-image
+    schedule:
+      interval: daily
+
+  - package-ecosystem: docker
+    directory: /infra/base-images/base-runner-debug
+    schedule:
+      interval: daily
+
+  - package-ecosystem: docker
+    directory: /infra/base-images/base-runner
+    schedule:
+      interval: daily
+
+  - package-ecosystem: gomod
+    directory: /infra/base-images/base-runner/gocoverage
+    schedule:
+      interval: daily
+
+  - package-ecosystem: docker
+    directory: /infra/build/blog
+    schedule:
+      interval: daily
+
+  - package-ecosystem: docker
+    directory: /infra/build/build_status
+    schedule:
+      interval: daily
+
+  - package-ecosystem: pip
+    directory: /infra/build/functions
+    schedule:
+      interval: daily
+
+  - package-ecosystem: docker
+    directory: /infra/build/functions/trial_build
+    schedule:
+      interval: daily
+
+  - package-ecosystem: docker
+    directory: /infra/build/fuzz-introspector-webapp
+    schedule:
+      interval: daily
+
+  - package-ecosystem: pip
+    directory: /infra/chronos
+    schedule:
+      interval: daily
+
+  - package-ecosystem: pip
+    directory: /infra/ci
+    schedule:
+      interval: daily
+
+  - package-ecosystem: docker
+    directory: /infra/cifuzz/cifuzz-base
+    schedule:
+      interval: daily
+
+  - package-ecosystem: npm
+    directory: /infra/cifuzz
+    schedule:
+      interval: daily
+
+  - package-ecosystem: pip
+    directory: /infra/cifuzz
+    schedule:
+      interval: daily
+
+  - package-ecosystem: docker
+    directory: /infra/cifuzz/test_data/external-project/.clusterfuzzlite
+    schedule:
+      interval: daily
+
+  - package-ecosystem: docker
+    directory: /infra/experimental/SystemSan/PoEs/node-shell-quote-v1.7.3
+    schedule:
+      interval: daily
+
+  - package-ecosystem: docker
+    directory: /infra/experimental/SystemSan/PoEs/pytorch-lightning-1.5.10
+    schedule:
+      interval: daily
+
+  - package-ecosystem: docker
+    directory: /infra/experimental/chronos
+    schedule:
+      interval: daily
+
+  - package-ecosystem: pip
+    directory: /infra/experimental/chronos
+    schedule:
+      interval: daily
+
+  - package-ecosystem: pip
+    directory: /infra/experimental/mcp
+    schedule:
+      interval: daily
+
+  - package-ecosystem: docker
+    directory: /infra/indexer
+    schedule:
+      interval: daily
+
+  - package-ecosystem: docker
+    directory: /infra/uploader
+    schedule:
+      interval: daily
+
+  - package-ecosystem: docker
+    directory: /projects/abseil-cpp
+    schedule:
+      interval: daily
+
+  - package-ecosystem: docker
+    directory: /projects/abseil-py
+    schedule:
+      interval: daily
+
+  - package-ecosystem: docker
+    directory: /projects/ada-url
+    schedule:
+      interval: daily
+
+  - package-ecosystem: docker
+    directory: /projects/adal
+    schedule:
+      interval: daily
+
+  - package-ecosystem: docker
+    directory: /projects/aiohttp
+    schedule:
+      interval: daily
+
+  - package-ecosystem: docker
+    directory: /projects/airflow
+    schedule:
+      interval: daily
+
+  - package-ecosystem: docker
+    directory: /projects/alembic
+    schedule:
+      interval: daily
+
+  - package-ecosystem: docker
+    directory: /projects/ampproject
+    schedule:
+      interval: daily
+
+  - package-ecosystem: docker
+    directory: /projects/angle
+    schedule:
+      interval: daily
+
+  - package-ecosystem: docker
+    directory: /projects/angular
+    schedule:
+      interval: daily
+
+  - package-ecosystem: docker
+    directory: /projects/angus-mail
+    schedule:
+      interval: daily
+
+  - package-ecosystem: docker
+    directory: /projects/anise
+    schedule:
+      interval: daily
+
+  - package-ecosystem: docker
+    directory: /projects/aniso8601
+    schedule:
+      interval: daily
+
+  - package-ecosystem: docker
+    directory: /projects/ansible
+    schedule:
+      interval: daily
+
+  - package-ecosystem: docker
+    directory: /projects/antlr3-java
+    schedule:
+      interval: daily
+
+  - package-ecosystem: docker
+    directory: /projects/antlr4-java
+    schedule:
+      interval: daily
+
+  - package-ecosystem: docker
+    directory: /projects/apache-axis2
+    schedule:
+      interval: daily
+
+  - package-ecosystem: docker
+    directory: /projects/apache-commons-bcel
+    schedule:
+      interval: daily
+
+  - package-ecosystem: docker
+    directory: /projects/apache-commons-beanutils
+    schedule:
+      interval: daily
+
+  - package-ecosystem: docker
+    directory: /projects/apache-commons-cli
+    schedule:
+      interval: daily
+
+  - package-ecosystem: docker
+    directory: /projects/apache-commons-codec
+    schedule:
+      interval: daily
+
+  - package-ecosystem: docker
+    directory: /projects/apache-commons-collections
+    schedule:
+      interval: daily
+
+  - package-ecosystem: docker
+    directory: /projects/apache-commons-compress
+    schedule:
+      interval: daily
+
+  - package-ecosystem: docker
+    directory: /projects/apache-commons-configuration
+    schedule:
+      interval: daily
+
+  - package-ecosystem: docker
+    directory: /projects/apache-commons-csv
+    schedule:
+      interval: daily
+
+  - package-ecosystem: docker
+    directory: /projects/apache-commons-fileupload
+    schedule:
+      interval: daily
+
+  - package-ecosystem: docker
+    directory: /projects/apache-commons-geometry
+    schedule:
+      interval: daily
+
+  - package-ecosystem: docker
+    directory: /projects/apache-commons-imaging
+    schedule:
+      interval: daily
+
+  - package-ecosystem: docker
+    directory: /projects/apache-commons-io
+    schedule:
+      interval: daily
+
+  - package-ecosystem: docker
+    directory: /projects/apache-commons-jxpath
+    schedule:
+      interval: daily
+
+  - package-ecosystem: docker
+    directory: /projects/apache-commons-lang
+    schedule:
+      interval: daily
+
+  - package-ecosystem: docker
+    directory: /projects/apache-commons-logging
+    schedule:
+      interval: daily
+
+  - package-ecosystem: docker
+    directory: /projects/apache-commons-math
+    schedule:
+      interval: daily
+
+  - package-ecosystem: docker
+    directory: /projects/apache-commons-net
+    schedule:
+      interval: daily
+
+  - package-ecosystem: docker
+    directory: /projects/apache-commons-text
+    schedule:
+      interval: daily
+
+  - package-ecosystem: docker
+    directory: /projects/apache-commons-validator
+    schedule:
+      interval: daily
+
+  - package-ecosystem: docker
+    directory: /projects/apache-cxf
+    schedule:
+      interval: daily
+
+  - package-ecosystem: docker
+    directory: /projects/apache-felix-dev
+    schedule:
+      interval: daily
+
+  - package-ecosystem: docker
+    directory: /projects/apache-httpd
+    schedule:
+      interval: daily
+
+  - package-ecosystem: docker
+    directory: /projects/apache-logging-log4cxx
+    schedule:
+      interval: daily
+
+  - package-ecosystem: docker
+    directory: /projects/apache-poi
+    schedule:
+      interval: daily
+
+  - package-ecosystem: docker
+    directory: /projects/apache-tika
+    schedule:
+      interval: daily
+
+  - package-ecosystem: docker
+    directory: /projects/aptos-core
+    schedule:
+      interval: daily
+
+  - package-ecosystem: docker
+    directory: /projects/archaius-core
+    schedule:
+      interval: daily
+
+  - package-ecosystem: docker
+    directory: /projects/arduinojson
+    schedule:
+      interval: daily
+
+  - package-ecosystem: docker
+    directory: /projects/argcomplete
+    schedule:
+      interval: daily
+
+  - package-ecosystem: docker
+    directory: /projects/argo
+    schedule:
+      interval: daily
+
+  - package-ecosystem: docker
+    directory: /projects/args
+    schedule:
+      interval: daily
+
+  - package-ecosystem: docker
+    directory: /projects/args4j
+    schedule:
+      interval: daily
+
+  - package-ecosystem: docker
+    directory: /projects/arrow-java
+    schedule:
+      interval: daily
+
+  - package-ecosystem: docker
+    directory: /projects/arrow-py
+    schedule:
+      interval: daily
+
+  - package-ecosystem: docker
+    directory: /projects/arrow
+    schedule:
+      interval: daily
+
+  - package-ecosystem: docker
+    directory: /projects/askama
+    schedule:
+      interval: daily
+
+  - package-ecosystem: docker
+    directory: /projects/asn1crypto
+    schedule:
+      interval: daily
+
+  - package-ecosystem: docker
+    directory: /projects/aspectj
+    schedule:
+      interval: daily
+
+  - package-ecosystem: docker
+    directory: /projects/aspell
+    schedule:
+      interval: daily
+
+  - package-ecosystem: docker
+    directory: /projects/assimp
+    schedule:
+      interval: daily
+
+  - package-ecosystem: docker
+    directory: /projects/astc-encoder
+    schedule:
+      interval: daily
+
+  - package-ecosystem: docker
+    directory: /projects/asteval
+    schedule:
+      interval: daily
+
+  - package-ecosystem: docker
+    directory: /projects/astro-compiler
+    schedule:
+      interval: daily
+
+  - package-ecosystem: docker
+    directory: /projects/astroid
+    schedule:
+      interval: daily
+
+  - package-ecosystem: docker
+    directory: /projects/asttokens
+    schedule:
+      interval: daily
+
+  - package-ecosystem: docker
+    directory: /projects/async-http-client
+    schedule:
+      interval: daily
+
+  - package-ecosystem: docker
+    directory: /projects/atomic
+    schedule:
+      interval: daily
+
+  - package-ecosystem: docker
+    directory: /projects/attrs
+    schedule:
+      interval: daily
+
+  - package-ecosystem: docker
+    directory: /projects/augeas
+    schedule:
+      interval: daily
+
+  - package-ecosystem: docker
+    directory: /projects/autoflake
+    schedule:
+      interval: daily
+
+  - package-ecosystem: docker
+    directory: /projects/autopep8
+    schedule:
+      interval: daily
+
+  - package-ecosystem: docker
+    directory: /projects/avahi
+    schedule:
+      interval: daily
+
+  - package-ecosystem: docker
+    directory: /projects/avro
+    schedule:
+      interval: daily
+
+  - package-ecosystem: docker
+    directory: /projects/azure-sdk-for-python
+    schedule:
+      interval: daily
+
+  - package-ecosystem: docker
+    directory: /projects/babel
+    schedule:
+      interval: daily
+
+  - package-ecosystem: docker
+    directory: /projects/bad_example
+    schedule:
+      interval: daily
+
+  - package-ecosystem: docker
+    directory: /projects/bazel-rules-fuzzing-test-java
+    schedule:
+      interval: daily
+
+  - package-ecosystem: docker
+    directory: /projects/bazel-rules-fuzzing-test
+    schedule:
+      interval: daily
+
+  - package-ecosystem: docker
+    directory: /projects/bc-gh
+    schedule:
+      interval: daily
+
+  - package-ecosystem: docker
+    directory: /projects/bc-java
+    schedule:
+      interval: daily
+
+  - package-ecosystem: docker
+    directory: /projects/bearssl
+    schedule:
+      interval: daily
+
+  - package-ecosystem: docker
+    directory: /projects/behaviortreecpp
+    schedule:
+      interval: daily
+
+  - package-ecosystem: docker
+    directory: /projects/bignum-fuzzer
+    schedule:
+      interval: daily
+
+  - package-ecosystem: docker
+    directory: /projects/bincode
+    schedule:
+      interval: daily
+
+  - package-ecosystem: docker
+    directory: /projects/bind9
+    schedule:
+      interval: daily
+
+  - package-ecosystem: docker
+    directory: /projects/binutils
+    schedule:
+      interval: daily
+
+  - package-ecosystem: docker
+    directory: /projects/bios-bmc-smm-error-logger
+    schedule:
+      interval: daily
+
+  - package-ecosystem: docker
+    directory: /projects/bitcoin-core
+    schedule:
+      interval: daily
+
+  - package-ecosystem: docker
+    directory: /projects/black
+    schedule:
+      interval: daily
+
+  - package-ecosystem: docker
+    directory: /projects/blackfriday
+    schedule:
+      interval: daily
+
+  - package-ecosystem: docker
+    directory: /projects/bleach
+    schedule:
+      interval: daily
+
+  - package-ecosystem: docker
+    directory: /projects/bloaty
+    schedule:
+      interval: daily
+
+  - package-ecosystem: docker
+    directory: /projects/bls-signatures
+    schedule:
+      interval: daily
+
+  - package-ecosystem: docker
+    directory: /projects/bluez
+    schedule:
+      interval: daily
+
+  - package-ecosystem: docker
+    directory: /projects/bmcweb
+    schedule:
+      interval: daily
+
+  - package-ecosystem: docker
+    directory: /projects/boost-beast
+    schedule:
+      interval: daily
+
+  - package-ecosystem: docker
+    directory: /projects/boost-json
+    schedule:
+      interval: daily
+
+  - package-ecosystem: docker
+    directory: /projects/boost
+    schedule:
+      interval: daily
+
+  - package-ecosystem: docker
+    directory: /projects/boringssl
+    schedule:
+      interval: daily
+
+  - package-ecosystem: docker
+    directory: /projects/botan
+    schedule:
+      interval: daily
+
+  - package-ecosystem: docker
+    directory: /projects/botocore
+    schedule:
+      interval: daily
+
+  - package-ecosystem: docker
+    directory: /projects/bottleneck
+    schedule:
+      interval: daily
+
+  - package-ecosystem: docker
+    directory: /projects/brotli-java
+    schedule:
+      interval: daily
+
+  - package-ecosystem: docker
+    directory: /projects/brotli
+    schedule:
+      interval: daily
+
+  - package-ecosystem: docker
+    directory: /projects/brpc
+    schedule:
+      interval: daily
+
+  - package-ecosystem: docker
+    directory: /projects/brunsli
+    schedule:
+      interval: daily
+
+  - package-ecosystem: docker
+    directory: /projects/bs4
+    schedule:
+      interval: daily
+
+  - package-ecosystem: docker
+    directory: /projects/bson-rust
+    schedule:
+      interval: daily
+
+  - package-ecosystem: docker
+    directory: /projects/burntsushi-toml
+    schedule:
+      interval: daily
+
+  - package-ecosystem: docker
+    directory: /projects/bz2file
+    schedule:
+      interval: daily
+
+  - package-ecosystem: docker
+    directory: /projects/bzip2
+    schedule:
+      interval: daily
+
+  - package-ecosystem: docker
+    directory: /projects/c-ares
+    schedule:
+      interval: daily
+
+  - package-ecosystem: docker
+    directory: /projects/c-blosc
+    schedule:
+      interval: daily
+
+  - package-ecosystem: docker
+    directory: /projects/c-blosc2
+    schedule:
+      interval: daily
+
+  - package-ecosystem: docker
+    directory: /projects/cachetools
+    schedule:
+      interval: daily
+
+  - package-ecosystem: docker
+    directory: /projects/caddy
+    schedule:
+      interval: daily
+
+  - package-ecosystem: docker
+    directory: /projects/caffeine
+    schedule:
+      interval: daily
+
+  - package-ecosystem: docker
+    directory: /projects/cairo
+    schedule:
+      interval: daily
+
+  - package-ecosystem: docker
+    directory: /projects/calcite-avatica
+    schedule:
+      interval: daily
+
+  - package-ecosystem: docker
+    directory: /projects/calcite
+    schedule:
+      interval: daily
+
+  - package-ecosystem: docker
+    directory: /projects/canvg
+    schedule:
+      interval: daily
+
+  - package-ecosystem: docker
+    directory: /projects/capnproto
+    schedule:
+      interval: daily
+
+  - package-ecosystem: docker
+    directory: /projects/capstone
+    schedule:
+      interval: daily
+
+  - package-ecosystem: docker
+    directory: /projects/cascadia
+    schedule:
+      interval: daily
+
+  - package-ecosystem: docker
+    directory: /projects/casync
+    schedule:
+      interval: daily
+
+  - package-ecosystem: docker
+    directory: /projects/cbor-java
+    schedule:
+      interval: daily
+
+  - package-ecosystem: docker
+    directory: /projects/cbor2
+    schedule:
+      interval: daily
+
+  - package-ecosystem: docker
+    directory: /projects/cctz
+    schedule:
+      interval: daily
+
+  - package-ecosystem: docker
+    directory: /projects/cel-cpp
+    schedule:
+      interval: daily
+
+  - package-ecosystem: docker
+    directory: /projects/cel-go
+    schedule:
+      interval: daily
+
+  - package-ecosystem: docker
+    directory: /projects/cert-manager
+    schedule:
+      interval: daily
+
+  - package-ecosystem: docker
+    directory: /projects/cfengine
+    schedule:
+      interval: daily
+
+  - package-ecosystem: docker
+    directory: /projects/cffi
+    schedule:
+      interval: daily
+
+  - package-ecosystem: docker
+    directory: /projects/cgif
+    schedule:
+      interval: daily
+
+  - package-ecosystem: docker
+    directory: /projects/cglib
+    schedule:
+      interval: daily
+
+  - package-ecosystem: docker
+    directory: /projects/chardet
+    schedule:
+      interval: daily
+
+  - package-ecosystem: docker
+    directory: /projects/charset_normalizer
+    schedule:
+      interval: daily
+
+  - package-ecosystem: docker
+    directory: /projects/checker-framework
+    schedule:
+      interval: daily
+
+  - package-ecosystem: docker
+    directory: /projects/checkstyle
+    schedule:
+      interval: daily
+
+  - package-ecosystem: docker
+    directory: /projects/chrono
+    schedule:
+      interval: daily
+
+  - package-ecosystem: docker
+    directory: /projects/cifuzz-example
+    schedule:
+      interval: daily
+
+  - package-ecosystem: docker
+    directory: /projects/cilium
+    schedule:
+      interval: daily
+
+  - package-ecosystem: docker
+    directory: /projects/circl
+    schedule:
+      interval: daily
+
+  - package-ecosystem: docker
+    directory: /projects/cirq
+    schedule:
+      interval: daily
+
+  - package-ecosystem: docker
+    directory: /projects/civetweb
+    schedule:
+      interval: daily
+
+  - package-ecosystem: docker
+    directory: /projects/cjson
+    schedule:
+      interval: daily
+
+  - package-ecosystem: docker
+    directory: /projects/clamav
+    schedule:
+      interval: daily
+
+  - package-ecosystem: docker
+    directory: /projects/clib
+    schedule:
+      interval: daily
+
+  - package-ecosystem: docker
+    directory: /projects/click
+    schedule:
+      interval: daily
+
+  - package-ecosystem: docker
+    directory: /projects/clickhouse
+    schedule:
+      interval: daily
+
+  - package-ecosystem: docker
+    directory: /projects/clock
+    schedule:
+      interval: daily
+
+  - package-ecosystem: docker
+    directory: /projects/closure-compiler
+    schedule:
+      interval: daily
+
+  - package-ecosystem: docker
+    directory: /projects/closure-library
+    schedule:
+      interval: daily
+
+  - package-ecosystem: docker
+    directory: /projects/cloud-custodian
+    schedule:
+      interval: daily
+
+  - package-ecosystem: docker
+    directory: /projects/cloud-hypervisor
+    schedule:
+      interval: daily
+
+  - package-ecosystem: docker
+    directory: /projects/cmake
+    schedule:
+      interval: daily
+
+  - package-ecosystem: docker
+    directory: /projects/cmark
+    schedule:
+      interval: daily
+
+  - package-ecosystem: docker
+    directory: /projects/cockroachdb
+    schedule:
+      interval: daily
+
+  - package-ecosystem: docker
+    directory: /projects/compress
+    schedule:
+      interval: daily
+
+  - package-ecosystem: docker
+    directory: /projects/config-validator
+    schedule:
+      interval: daily
+
+  - package-ecosystem: docker
+    directory: /projects/configparser
+    schedule:
+      interval: daily
+
+  - package-ecosystem: docker
+    directory: /projects/connectedhomeip
+    schedule:
+      interval: daily
+
+  - package-ecosystem: docker
+    directory: /projects/connexion
+    schedule:
+      interval: daily
+
+  - package-ecosystem: docker
+    directory: /projects/containerd
+    schedule:
+      interval: daily
+
+  - package-ecosystem: docker
+    directory: /projects/cosign
+    schedule:
+      interval: daily
+
+  - package-ecosystem: docker
+    directory: /projects/cosmos-sdk
+    schedule:
+      interval: daily
+
+  - package-ecosystem: docker
+    directory: /projects/coturn
+    schedule:
+      interval: daily
+
+  - package-ecosystem: docker
+    directory: /projects/coveragepy
+    schedule:
+      interval: daily
+
+  - package-ecosystem: docker
+    directory: /projects/cpp-httplib
+    schedule:
+      interval: daily
+
+  - package-ecosystem: docker
+    directory: /projects/cppcheck
+    schedule:
+      interval: daily
+
+  - package-ecosystem: docker
+    directory: /projects/cppitertools
+    schedule:
+      interval: daily
+
+  - package-ecosystem: docker
+    directory: /projects/cpuinfo
+    schedule:
+      interval: daily
+
+  - package-ecosystem: docker
+    directory: /projects/cpython3
+    schedule:
+      interval: daily
+
+  - package-ecosystem: docker
+    directory: /projects/cras
+    schedule:
+      interval: daily
+
+  - package-ecosystem: docker
+    directory: /projects/cri-o
+    schedule:
+      interval: daily
+
+  - package-ecosystem: docker
+    directory: /projects/croaring
+    schedule:
+      interval: daily
+
+  - package-ecosystem: docker
+    directory: /projects/cron-utils
+    schedule:
+      interval: daily
+
+  - package-ecosystem: docker
+    directory: /projects/croniter
+    schedule:
+      interval: daily
+
+  - package-ecosystem: docker
+    directory: /projects/crossplane
+    schedule:
+      interval: daily
+
+  - package-ecosystem: docker
+    directory: /projects/crosvm
+    schedule:
+      interval: daily
+
+  - package-ecosystem: docker
+    directory: /projects/crow
+    schedule:
+      interval: daily
+
+  - package-ecosystem: docker
+    directory: /projects/cryptofuzz
+    schedule:
+      interval: daily
+
+  - package-ecosystem: docker
+    directory: /projects/cryptography
+    schedule:
+      interval: daily
+
+  - package-ecosystem: docker
+    directory: /projects/cryptsetup
+    schedule:
+      interval: daily
+
+  - package-ecosystem: docker
+    directory: /projects/cssselect
+    schedule:
+      interval: daily
+
+  - package-ecosystem: docker
+    directory: /projects/cubefs
+    schedule:
+      interval: daily
+
+  - package-ecosystem: docker
+    directory: /projects/cups-filters
+    schedule:
+      interval: daily
+
+  - package-ecosystem: docker
+    directory: /projects/cups
+    schedule:
+      interval: daily
+
+  - package-ecosystem: docker
+    directory: /projects/curl
+    schedule:
+      interval: daily
+
+  - package-ecosystem: docker
+    directory: /projects/curvesapi
+    schedule:
+      interval: daily
+
+  - package-ecosystem: docker
+    directory: /projects/cxxopts
+    schedule:
+      interval: daily
+
+  - package-ecosystem: docker
+    directory: /projects/cyclonedds
+    schedule:
+      interval: daily
+
+  - package-ecosystem: docker
+    directory: /projects/d3
+    schedule:
+      interval: daily
+
+  - package-ecosystem: docker
+    directory: /projects/dapr
+    schedule:
+      interval: daily
+
+  - package-ecosystem: docker
+    directory: /projects/dart
+    schedule:
+      interval: daily
+
+  - package-ecosystem: docker
+    directory: /projects/dask
+    schedule:
+      interval: daily
+
+  - package-ecosystem: docker
+    directory: /projects/data-encoding
+    schedule:
+      interval: daily
+
+  - package-ecosystem: docker
+    directory: /projects/dateparser
+    schedule:
+      interval: daily
+
+  - package-ecosystem: docker
+    directory: /projects/dav1d
+    schedule:
+      interval: daily
+
+  - package-ecosystem: docker
+    directory: /projects/dbus-broker
+    schedule:
+      interval: daily
+
+  - package-ecosystem: docker
+    directory: /projects/dcmtk
+    schedule:
+      interval: daily
+
+  - package-ecosystem: docker
+    directory: /projects/decorator
+    schedule:
+      interval: daily
+
+  - package-ecosystem: docker
+    directory: /projects/defusedxml
+    schedule:
+      interval: daily
+
+  - package-ecosystem: docker
+    directory: /projects/demangle
+    schedule:
+      interval: daily
+
+  - package-ecosystem: docker
+    directory: /projects/deno
+    schedule:
+      interval: daily
+
+  - package-ecosystem: docker
+    directory: /projects/dgraph
+    schedule:
+      interval: daily
+
+  - package-ecosystem: docker
+    directory: /projects/digest
+    schedule:
+      interval: daily
+
+  - package-ecosystem: docker
+    directory: /projects/dill
+    schedule:
+      interval: daily
+
+  - package-ecosystem: docker
+    directory: /projects/distlib
+    schedule:
+      interval: daily
+
+  - package-ecosystem: docker
+    directory: /projects/distribution
+    schedule:
+      interval: daily
+
+  - package-ecosystem: docker
+    directory: /projects/django
+    schedule:
+      interval: daily
+
+  - package-ecosystem: docker
+    directory: /projects/dlplibs
+    schedule:
+      interval: daily
+
+  - package-ecosystem: docker
+    directory: /projects/dng_sdk
+    schedule:
+      interval: daily
+
+  - package-ecosystem: docker
+    directory: /projects/dnsmasq
+    schedule:
+      interval: daily
+
+  - package-ecosystem: docker
+    directory: /projects/dnspython
+    schedule:
+      interval: daily
+
+  - package-ecosystem: docker
+    directory: /projects/docker-client
+    schedule:
+      interval: daily
+
+  - package-ecosystem: docker
+    directory: /projects/docutils
+    schedule:
+      interval: daily
+
+  - package-ecosystem: docker
+    directory: /projects/dom4j
+    schedule:
+      interval: daily
+
+  - package-ecosystem: docker
+    directory: /projects/double-conversion
+    schedule:
+      interval: daily
+
+  - package-ecosystem: docker
+    directory: /projects/dovecot
+    schedule:
+      interval: daily
+
+  - package-ecosystem: docker
+    directory: /projects/draco
+    schedule:
+      interval: daily
+
+  - package-ecosystem: docker
+    directory: /projects/dragonfly
+    schedule:
+      interval: daily
+
+  - package-ecosystem: docker
+    directory: /projects/dropbear
+    schedule:
+      interval: daily
+
+  - package-ecosystem: docker
+    directory: /projects/dropwizard
+    schedule:
+      interval: daily
+
+  - package-ecosystem: docker
+    directory: /projects/duckdb
+    schedule:
+      interval: daily
+
+  - package-ecosystem: docker
+    directory: /projects/dulwich
+    schedule:
+      interval: daily
+
+  - package-ecosystem: docker
+    directory: /projects/e2fsprogs
+    schedule:
+      interval: daily
+
+  - package-ecosystem: docker
+    directory: /projects/easywsclient
+    schedule:
+      interval: daily
+
+  - package-ecosystem: docker
+    directory: /projects/ecc-diff-fuzzer
+    schedule:
+      interval: daily
+
+  - package-ecosystem: docker
+    directory: /projects/ecdsa-python
+    schedule:
+      interval: daily
+
+  - package-ecosystem: docker
+    directory: /projects/eclipse-equinox
+    schedule:
+      interval: daily
+
+  - package-ecosystem: docker
+    directory: /projects/edk2
+    schedule:
+      interval: daily
+
+  - package-ecosystem: docker
+    directory: /projects/eigen
+    schedule:
+      interval: daily
+
+  - package-ecosystem: docker
+    directory: /projects/elfutils
+    schedule:
+      interval: daily
+
+  - package-ecosystem: docker
+    directory: /projects/envoy
+    schedule:
+      interval: daily
+
+  - package-ecosystem: docker
+    directory: /projects/erigon
+    schedule:
+      interval: daily
+
+  - package-ecosystem: docker
+    directory: /projects/esp-v2
+    schedule:
+      interval: daily
+
+  - package-ecosystem: docker
+    directory: /projects/espeak-ng
+    schedule:
+      interval: daily
+
+  - package-ecosystem: docker
+    directory: /projects/et-xmlfile
+    schedule:
+      interval: daily
+
+  - package-ecosystem: docker
+    directory: /projects/etcd
+    schedule:
+      interval: daily
+
+  - package-ecosystem: docker
+    directory: /projects/evo-inflector
+    schedule:
+      interval: daily
+
+  - package-ecosystem: docker
+    directory: /projects/example
+    schedule:
+      interval: daily
+
+  - package-ecosystem: docker
+    directory: /projects/exiv2
+    schedule:
+      interval: daily
+
+  - package-ecosystem: docker
+    directory: /projects/exp4j
+    schedule:
+      interval: daily
+
+  - package-ecosystem: docker
+    directory: /projects/expat
+    schedule:
+      interval: daily
+
+  - package-ecosystem: docker
+    directory: /projects/expr
+    schedule:
+      interval: daily
+
+  - package-ecosystem: docker
+    directory: /projects/exprtk
+    schedule:
+      interval: daily
+
+  - package-ecosystem: docker
+    directory: /projects/faad2
+    schedule:
+      interval: daily
+
+  - package-ecosystem: docker
+    directory: /projects/fabric
+    schedule:
+      interval: daily
+
+  - package-ecosystem: docker
+    directory: /projects/face
+    schedule:
+      interval: daily
+
+  - package-ecosystem: docker
+    directory: /projects/fast-dds
+    schedule:
+      interval: daily
+
+  - package-ecosystem: docker
+    directory: /projects/fast-xml-parser
+    schedule:
+      interval: daily
+
+  - package-ecosystem: docker
+    directory: /projects/fast_float
+    schedule:
+      interval: daily
+
+  - package-ecosystem: docker
+    directory: /projects/fastcsv
+    schedule:
+      interval: daily
+
+  - package-ecosystem: docker
+    directory: /projects/fasthttp
+    schedule:
+      interval: daily
+
+  - package-ecosystem: docker
+    directory: /projects/fastify
+    schedule:
+      interval: daily
+
+  - package-ecosystem: docker
+    directory: /projects/fastjson
+    schedule:
+      interval: daily
+
+  - package-ecosystem: docker
+    directory: /projects/fastjson2
+    schedule:
+      interval: daily
+
+  - package-ecosystem: docker
+    directory: /projects/feign
+    schedule:
+      interval: daily
+
+  - package-ecosystem: docker
+    directory: /projects/ffmpeg
+    schedule:
+      interval: daily
+
+  - package-ecosystem: docker
+    directory: /projects/ffms2
+    schedule:
+      interval: daily
+
+  - package-ecosystem: docker
+    directory: /projects/fftw3
+    schedule:
+      interval: daily
+
+  - package-ecosystem: docker
+    directory: /projects/file
+    schedule:
+      interval: daily
+
+  - package-ecosystem: docker
+    directory: /projects/filelock
+    schedule:
+      interval: daily
+
+  - package-ecosystem: docker
+    directory: /projects/filesystem_spec
+    schedule:
+      interval: daily
+
+  - package-ecosystem: docker
+    directory: /projects/fio
+    schedule:
+      interval: daily
+
+  - package-ecosystem: docker
+    directory: /projects/fips203
+    schedule:
+      interval: daily
+
+  - package-ecosystem: docker
+    directory: /projects/firefox
+    schedule:
+      interval: daily
+
+  - package-ecosystem: docker
+    directory: /projects/firestore
+    schedule:
+      interval: daily
+
+  - package-ecosystem: docker
+    directory: /projects/flac
+    schedule:
+      interval: daily
+
+  - package-ecosystem: docker
+    directory: /projects/flask-jwt-extended
+    schedule:
+      interval: daily
+
+  - package-ecosystem: docker
+    directory: /projects/flask-restx
+    schedule:
+      interval: daily
+
+  - package-ecosystem: docker
+    directory: /projects/flask-wtf
+    schedule:
+      interval: daily
+
+  - package-ecosystem: docker
+    directory: /projects/flask
+    schedule:
+      interval: daily
+
+  - package-ecosystem: docker
+    directory: /projects/flatbuffers
+    schedule:
+      interval: daily
+
+  - package-ecosystem: docker
+    directory: /projects/flate2-rs
+    schedule:
+      interval: daily
+
+  - package-ecosystem: docker
+    directory: /projects/flex
+    schedule:
+      interval: daily
+
+  - package-ecosystem: docker
+    directory: /projects/fluent-bit
+    schedule:
+      interval: daily
+
+  - package-ecosystem: docker
+    directory: /projects/fluxcd
+    schedule:
+      interval: daily
+
+  - package-ecosystem: docker
+    directory: /projects/flyway
+    schedule:
+      interval: daily
+
+  - package-ecosystem: docker
+    directory: /projects/fmt
+    schedule:
+      interval: daily
+
+  - package-ecosystem: docker
+    directory: /projects/fontations
+    schedule:
+      interval: daily
+
+  - package-ecosystem: docker
+    directory: /projects/freeimage
+    schedule:
+      interval: daily
+
+  - package-ecosystem: docker
+    directory: /projects/freeradius
+    schedule:
+      interval: daily
+
+  - package-ecosystem: docker
+    directory: /projects/freerdp
+    schedule:
+      interval: daily
+
+  - package-ecosystem: docker
+    directory: /projects/freetype2
+    schedule:
+      interval: daily
+
+  - package-ecosystem: docker
+    directory: /projects/fribidi
+    schedule:
+      interval: daily
+
+  - package-ecosystem: docker
+    directory: /projects/frr
+    schedule:
+      interval: daily
+
+  - package-ecosystem: docker
+    directory: /projects/fsnotify
+    schedule:
+      interval: daily
+
+  - package-ecosystem: docker
+    directory: /projects/ftfy
+    schedule:
+      interval: daily
+
+  - package-ecosystem: docker
+    directory: /projects/fuzzing-puzzles
+    schedule:
+      interval: daily
+
+  - package-ecosystem: docker
+    directory: /projects/fuzztest-example
+    schedule:
+      interval: daily
+
+  - package-ecosystem: docker
+    directory: /projects/fuzztest-raksha
+    schedule:
+      interval: daily
+
+  - package-ecosystem: docker
+    directory: /projects/fuzzywuzzy
+    schedule:
+      interval: daily
+
+  - package-ecosystem: docker
+    directory: /projects/fwupd
+    schedule:
+      interval: daily
+
+  - package-ecosystem: docker
+    directory: /projects/g-api-auth-httplib2
+    schedule:
+      interval: daily
+
+  - package-ecosystem: docker
+    directory: /projects/g-api-auth-library-python
+    schedule:
+      interval: daily
+
+  - package-ecosystem: docker
+    directory: /projects/g-api-pubsub
+    schedule:
+      interval: daily
+
+  - package-ecosystem: docker
+    directory: /projects/g-api-py-api-common-protos
+    schedule:
+      interval: daily
+
+  - package-ecosystem: docker
+    directory: /projects/g-api-py-oauthlib
+    schedule:
+      interval: daily
+
+  - package-ecosystem: docker
+    directory: /projects/g-api-python-bigquery-storage
+    schedule:
+      interval: daily
+
+  - package-ecosystem: docker
+    directory: /projects/g-api-python-client
+    schedule:
+      interval: daily
+
+  - package-ecosystem: docker
+    directory: /projects/g-api-python-cloud-core
+    schedule:
+      interval: daily
+
+  - package-ecosystem: docker
+    directory: /projects/g-api-python-firestore
+    schedule:
+      interval: daily
+
+  - package-ecosystem: docker
+    directory: /projects/g-api-python-tasks
+    schedule:
+      interval: daily
+
+  - package-ecosystem: docker
+    directory: /projects/g-api-resource-manager
+    schedule:
+      interval: daily
+
+  - package-ecosystem: docker
+    directory: /projects/g-api-resumable-media-python
+    schedule:
+      interval: daily
+
+  - package-ecosystem: docker
+    directory: /projects/g-api-secret-manager
+    schedule:
+      interval: daily
+
+  - package-ecosystem: docker
+    directory: /projects/g-apis-py-api-core
+    schedule:
+      interval: daily
+
+  - package-ecosystem: docker
+    directory: /projects/g-auth-library-java
+    schedule:
+      interval: daily
+
+  - package-ecosystem: docker
+    directory: /projects/g-cloud-logging-py
+    schedule:
+      interval: daily
+
+  - package-ecosystem: docker
+    directory: /projects/g-http-java-client
+    schedule:
+      interval: daily
+
+  - package-ecosystem: docker
+    directory: /projects/g-oauth-java-client
+    schedule:
+      interval: daily
+
+  - package-ecosystem: docker
+    directory: /projects/g-py-bigquery
+    schedule:
+      interval: daily
+
+  - package-ecosystem: docker
+    directory: /projects/g-py-crc32c
+    schedule:
+      interval: daily
+
+  - package-ecosystem: docker
+    directory: /projects/gast
+    schedule:
+      interval: daily
+
+  - package-ecosystem: docker
+    directory: /projects/gateway
+    schedule:
+      interval: daily
+
+  - package-ecosystem: docker
+    directory: /projects/gc-iam
+    schedule:
+      interval: daily
+
+  - package-ecosystem: docker
+    directory: /projects/gcloud-error-py
+    schedule:
+      interval: daily
+
+  - package-ecosystem: docker
+    directory: /projects/gcloud-go
+    schedule:
+      interval: daily
+
+  - package-ecosystem: docker
+    directory: /projects/gcp-python-cloud-storage
+    schedule:
+      interval: daily
+
+  - package-ecosystem: docker
+    directory: /projects/gdal
+    schedule:
+      interval: daily
+
+  - package-ecosystem: docker
+    directory: /projects/gdbm
+    schedule:
+      interval: daily
+
+  - package-ecosystem: docker
+    directory: /projects/gdk-pixbuf
+    schedule:
+      interval: daily
+
+  - package-ecosystem: docker
+    directory: /projects/genshi
+    schedule:
+      interval: daily
+
+  - package-ecosystem: docker
+    directory: /projects/geos
+    schedule:
+      interval: daily
+
+  - package-ecosystem: docker
+    directory: /projects/gfwx
+    schedule:
+      interval: daily
+
+  - package-ecosystem: docker
+    directory: /projects/ghostscript
+    schedule:
+      interval: daily
+
+  - package-ecosystem: docker
+    directory: /projects/giflib
+    schedule:
+      interval: daily
+
+  - package-ecosystem: docker
+    directory: /projects/gimli
+    schedule:
+      interval: daily
+
+  - package-ecosystem: docker
+    directory: /projects/git
+    schedule:
+      interval: daily
+
+  - package-ecosystem: docker
+    directory: /projects/gitdb
+    schedule:
+      interval: daily
+
+  - package-ecosystem: docker
+    directory: /projects/gitea
+    schedule:
+      interval: daily
+
+  - package-ecosystem: docker
+    directory: /projects/github_scarecrow
+    schedule:
+      interval: daily
+
+  - package-ecosystem: docker
+    directory: /projects/gitoxide
+    schedule:
+      interval: daily
+
+  - package-ecosystem: docker
+    directory: /projects/gitpython
+    schedule:
+      interval: daily
+
+  - package-ecosystem: docker
+    directory: /projects/glaze
+    schedule:
+      interval: daily
+
+  - package-ecosystem: docker
+    directory: /projects/glib
+    schedule:
+      interval: daily
+
+  - package-ecosystem: docker
+    directory: /projects/glog
+    schedule:
+      interval: daily
+
+  - package-ecosystem: docker
+    directory: /projects/glom
+    schedule:
+      interval: daily
+
+  - package-ecosystem: docker
+    directory: /projects/glslang
+    schedule:
+      interval: daily
+
+  - package-ecosystem: docker
+    directory: /projects/gluon
+    schedule:
+      interval: daily
+
+  - package-ecosystem: docker
+    directory: /projects/gnupg
+    schedule:
+      interval: daily
+
+  - package-ecosystem: docker
+    directory: /projects/gnutls
+    schedule:
+      interval: daily
+
+  - package-ecosystem: docker
+    directory: /projects/go-attestation
+    schedule:
+      interval: daily
+
+  - package-ecosystem: docker
+    directory: /projects/go-cmp
+    schedule:
+      interval: daily
+
+  - package-ecosystem: docker
+    directory: /projects/go-coap
+    schedule:
+      interval: daily
+
+  - package-ecosystem: docker
+    directory: /projects/go-containerregistry
+    schedule:
+      interval: daily
+
+  - package-ecosystem: docker
+    directory: /projects/go-coredns
+    schedule:
+      interval: daily
+
+  - package-ecosystem: docker
+    directory: /projects/go-dhcp
+    schedule:
+      interval: daily
+
+  - package-ecosystem: docker
+    directory: /projects/go-dns
+    schedule:
+      interval: daily
+
+  - package-ecosystem: docker
+    directory: /projects/go-ethereum
+    schedule:
+      interval: daily
+
+  - package-ecosystem: docker
+    directory: /projects/go-git
+    schedule:
+      interval: daily
+
+  - package-ecosystem: docker
+    directory: /projects/go-humanize
+    schedule:
+      interval: daily
+
+  - package-ecosystem: docker
+    directory: /projects/go-json-iterator
+    schedule:
+      interval: daily
+
+  - package-ecosystem: docker
+    directory: /projects/go-ldap
+    schedule:
+      interval: daily
+
+  - package-ecosystem: docker
+    directory: /projects/go-ole
+    schedule:
+      interval: daily
+
+  - package-ecosystem: docker
+    directory: /projects/go-pprof
+    schedule:
+      interval: daily
+
+  - package-ecosystem: docker
+    directory: /projects/go-readline
+    schedule:
+      interval: daily
+
+  - package-ecosystem: docker
+    directory: /projects/go-redis
+    schedule:
+      interval: daily
+
+  - package-ecosystem: docker
+    directory: /projects/go-sftp
+    schedule:
+      interval: daily
+
+  - package-ecosystem: docker
+    directory: /projects/go-shlex
+    schedule:
+      interval: daily
+
+  - package-ecosystem: docker
+    directory: /projects/go-snappy
+    schedule:
+      interval: daily
+
+  - package-ecosystem: docker
+    directory: /projects/go-sqlite3
+    schedule:
+      interval: daily
+
+  - package-ecosystem: docker
+    directory: /projects/go-toml
+    schedule:
+      interval: daily
+
+  - package-ecosystem: docker
+    directory: /projects/go-yaml
+    schedule:
+      interval: daily
+
+  - package-ecosystem: docker
+    directory: /projects/gobgp
+    schedule:
+      interval: daily
+
+  - package-ecosystem: docker
+    directory: /projects/gogo-protobuf
+    schedule:
+      interval: daily
+
+  - package-ecosystem: docker
+    directory: /projects/goipp
+    schedule:
+      interval: daily
+
+  - package-ecosystem: docker
+    directory: /projects/golang-appengine
+    schedule:
+      interval: daily
+
+  - package-ecosystem: docker
+    directory: /projects/golang-protobuf
+    schedule:
+      interval: daily
+
+  - package-ecosystem: docker
+    directory: /projects/golang
+    schedule:
+      interval: daily
+
+  - package-ecosystem: docker
+    directory: /projects/gonids
+    schedule:
+      interval: daily
+
+  - package-ecosystem: docker
+    directory: /projects/gopacket
+    schedule:
+      interval: daily
+
+  - package-ecosystem: docker
+    directory: /projects/gopsutil
+    schedule:
+      interval: daily
+
+  - package-ecosystem: docker
+    directory: /projects/gosnmp
+    schedule:
+      interval: daily
+
+  - package-ecosystem: docker
+    directory: /projects/gpac
+    schedule:
+      interval: daily
+
+  - package-ecosystem: docker
+    directory: /projects/gprof2dot
+    schedule:
+      interval: daily
+
+  - package-ecosystem: docker
+    directory: /projects/gpsd
+    schedule:
+      interval: daily
+
+  - package-ecosystem: docker
+    directory: /projects/graphicsmagick
+    schedule:
+      interval: daily
+
+  - package-ecosystem: docker
+    directory: /projects/graphql-java
+    schedule:
+      interval: daily
+
+  - package-ecosystem: docker
+    directory: /projects/greenmail
+    schedule:
+      interval: daily
+
+  - package-ecosystem: docker
+    directory: /projects/grok
+    schedule:
+      interval: daily
+
+  - package-ecosystem: docker
+    directory: /projects/groovy
+    schedule:
+      interval: daily
+
+  - package-ecosystem: docker
+    directory: /projects/grpc-gateway
+    schedule:
+      interval: daily
+
+  - package-ecosystem: docker
+    directory: /projects/grpc-go
+    schedule:
+      interval: daily
+
+  - package-ecosystem: docker
+    directory: /projects/grpc-httpjson-transcoding
+    schedule:
+      interval: daily
+
+  - package-ecosystem: docker
+    directory: /projects/grpc-py
+    schedule:
+      interval: daily
+
+  - package-ecosystem: docker
+    directory: /projects/grpc-swift
+    schedule:
+      interval: daily
+
+  - package-ecosystem: docker
+    directory: /projects/gson
+    schedule:
+      interval: daily
+
+  - package-ecosystem: docker
+    directory: /projects/gss-ntlmssp
+    schedule:
+      interval: daily
+
+  - package-ecosystem: docker
+    directory: /projects/gstreamer
+    schedule:
+      interval: daily
+
+  - package-ecosystem: docker
+    directory: /projects/guava
+    schedule:
+      interval: daily
+
+  - package-ecosystem: docker
+    directory: /projects/guetzli
+    schedule:
+      interval: daily
+
+  - package-ecosystem: docker
+    directory: /projects/guice
+    schedule:
+      interval: daily
+
+  - package-ecosystem: docker
+    directory: /projects/gunicorn
+    schedule:
+      interval: daily
+
+  - package-ecosystem: docker
+    directory: /projects/gwt
+    schedule:
+      interval: daily
+
+  - package-ecosystem: docker
+    directory: /projects/h11
+    schedule:
+      interval: daily
+
+  - package-ecosystem: docker
+    directory: /projects/h2database
+    schedule:
+      interval: daily
+
+  - package-ecosystem: docker
+    directory: /projects/h2o
+    schedule:
+      interval: daily
+
+  - package-ecosystem: docker
+    directory: /projects/h3
+    schedule:
+      interval: daily
+
+  - package-ecosystem: docker
+    directory: /projects/h5py
+    schedule:
+      interval: daily
+
+  - package-ecosystem: docker
+    directory: /projects/hadoop
+    schedule:
+      interval: daily
+
+  - package-ecosystem: docker
+    directory: /projects/halide
+    schedule:
+      interval: daily
+
+  - package-ecosystem: docker
+    directory: /projects/hamcrest
+    schedule:
+      interval: daily
+
+  - package-ecosystem: docker
+    directory: /projects/haproxy
+    schedule:
+      interval: daily
+
+  - package-ecosystem: docker
+    directory: /projects/harfbuzz
+    schedule:
+      interval: daily
+
+  - package-ecosystem: docker
+    directory: /projects/hcl
+    schedule:
+      interval: daily
+
+  - package-ecosystem: docker
+    directory: /projects/hdf5
+    schedule:
+      interval: daily
+
+  - package-ecosystem: docker
+    directory: /projects/hdrhistogram
+    schedule:
+      interval: daily
+
+  - package-ecosystem: docker
+    directory: /projects/helm
+    schedule:
+      interval: daily
+
+  - package-ecosystem: docker
+    directory: /projects/hermes
+    schedule:
+      interval: daily
+
+  - package-ecosystem: docker
+    directory: /projects/hibernate-orm
+    schedule:
+      interval: daily
+
+  - package-ecosystem: docker
+    directory: /projects/hibernate-validator
+    schedule:
+      interval: daily
+
+  - package-ecosystem: docker
+    directory: /projects/highwayhash
+    schedule:
+      interval: daily
+
+  - package-ecosystem: docker
+    directory: /projects/hikaricp
+    schedule:
+      interval: daily
+
+  - package-ecosystem: docker
+    directory: /projects/hiredis-py
+    schedule:
+      interval: daily
+
+  - package-ecosystem: docker
+    directory: /projects/hiredis
+    schedule:
+      interval: daily
+
+  - package-ecosystem: docker
+    directory: /projects/hive
+    schedule:
+      interval: daily
+
+  - package-ecosystem: docker
+    directory: /projects/hoextdown
+    schedule:
+      interval: daily
+
+  - package-ecosystem: docker
+    directory: /projects/hostap
+    schedule:
+      interval: daily
+
+  - package-ecosystem: docker
+    directory: /projects/hpn-ssh
+    schedule:
+      interval: daily
+
+  - package-ecosystem: docker
+    directory: /projects/hsqldb
+    schedule:
+      interval: daily
+
+  - package-ecosystem: docker
+    directory: /projects/html2text
+    schedule:
+      interval: daily
+
+  - package-ecosystem: docker
+    directory: /projects/html5lib-python
+    schedule:
+      interval: daily
+
+  - package-ecosystem: docker
+    directory: /projects/htmlunit
+    schedule:
+      interval: daily
+
+  - package-ecosystem: docker
+    directory: /projects/htslib
+    schedule:
+      interval: daily
+
+  - package-ecosystem: docker
+    directory: /projects/http-parser
+    schedule:
+      interval: daily
+
+  - package-ecosystem: docker
+    directory: /projects/http-pattern-matcher
+    schedule:
+      interval: daily
+
+  - package-ecosystem: docker
+    directory: /projects/httparse
+    schedule:
+      interval: daily
+
+  - package-ecosystem: docker
+    directory: /projects/httpcomponents-client
+    schedule:
+      interval: daily
+
+  - package-ecosystem: docker
+    directory: /projects/httpcomponents-core
+    schedule:
+      interval: daily
+
+  - package-ecosystem: docker
+    directory: /projects/httpcore
+    schedule:
+      interval: daily
+
+  - package-ecosystem: docker
+    directory: /projects/httplib2
+    schedule:
+      interval: daily
+
+  - package-ecosystem: docker
+    directory: /projects/httpretty
+    schedule:
+      interval: daily
+
+  - package-ecosystem: docker
+    directory: /projects/httpx
+    schedule:
+      interval: daily
+
+  - package-ecosystem: docker
+    directory: /projects/hugo
+    schedule:
+      interval: daily
+
+  - package-ecosystem: docker
+    directory: /projects/hunspell
+    schedule:
+      interval: daily
+
+  - package-ecosystem: docker
+    directory: /projects/hwloc
+    schedule:
+      interval: daily
+
+  - package-ecosystem: docker
+    directory: /projects/hyperium
+    schedule:
+      interval: daily
+
+  - package-ecosystem: docker
+    directory: /projects/ibmswtpm2
+    schedule:
+      interval: daily
+
+  - package-ecosystem: docker
+    directory: /projects/icalendar
+    schedule:
+      interval: daily
+
+  - package-ecosystem: docker
+    directory: /projects/icu
+    schedule:
+      interval: daily
+
+  - package-ecosystem: docker
+    directory: /projects/idna
+    schedule:
+      interval: daily
+
+  - package-ecosystem: docker
+    directory: /projects/igraph
+    schedule:
+      interval: daily
+
+  - package-ecosystem: docker
+    directory: /projects/ijson
+    schedule:
+      interval: daily
+
+  - package-ecosystem: docker
+    directory: /projects/image-png
+    schedule:
+      interval: daily
+
+  - package-ecosystem: docker
+    directory: /projects/image-rs
+    schedule:
+      interval: daily
+
+  - package-ecosystem: docker
+    directory: /projects/imageio
+    schedule:
+      interval: daily
+
+  - package-ecosystem: docker
+    directory: /projects/imagemagick
+    schedule:
+      interval: daily
+
+  - package-ecosystem: docker
+    directory: /projects/immer
+    schedule:
+      interval: daily
+
+  - package-ecosystem: docker
+    directory: /projects/importlib_metadata
+    schedule:
+      interval: daily
+
+  - package-ecosystem: docker
+    directory: /projects/inchi
+    schedule:
+      interval: daily
+
+  - package-ecosystem: docker
+    directory: /projects/influxdb
+    schedule:
+      interval: daily
+
+  - package-ecosystem: docker
+    directory: /projects/iniconfig
+    schedule:
+      interval: daily
+
+  - package-ecosystem: docker
+    directory: /projects/inih
+    schedule:
+      interval: daily
+
+  - package-ecosystem: docker
+    directory: /projects/ion-java
+    schedule:
+      interval: daily
+
+  - package-ecosystem: docker
+    directory: /projects/ipaddress
+    schedule:
+      interval: daily
+
+  - package-ecosystem: docker
+    directory: /projects/iperf
+    schedule:
+      interval: daily
+
+  - package-ecosystem: docker
+    directory: /projects/ipfs
+    schedule:
+      interval: daily
+
+  - package-ecosystem: docker
+    directory: /projects/ipp-usb
+    schedule:
+      interval: daily
+
+  - package-ecosystem: docker
+    directory: /projects/ipykernel
+    schedule:
+      interval: daily
+
+  - package-ecosystem: docker
+    directory: /projects/ipython
+    schedule:
+      interval: daily
+
+  - package-ecosystem: docker
+    directory: /projects/iroha
+    schedule:
+      interval: daily
+
+  - package-ecosystem: docker
+    directory: /projects/irssi
+    schedule:
+      interval: daily
+
+  - package-ecosystem: docker
+    directory: /projects/isodate
+    schedule:
+      interval: daily
+
+  - package-ecosystem: docker
+    directory: /projects/istio-ztunnel
+    schedule:
+      interval: daily
+
+  - package-ecosystem: docker
+    directory: /projects/istio
+    schedule:
+      interval: daily
+
+  - package-ecosystem: docker
+    directory: /projects/itext7
+    schedule:
+      interval: daily
+
+  - package-ecosystem: docker
+    directory: /projects/itoa
+    schedule:
+      interval: daily
+
+  - package-ecosystem: docker
+    directory: /projects/itsdangerous
+    schedule:
+      interval: daily
+
+  - package-ecosystem: docker
+    directory: /projects/jackson-core
+    schedule:
+      interval: daily
+
+  - package-ecosystem: docker
+    directory: /projects/jackson-databind
+    schedule:
+      interval: daily
+
+  - package-ecosystem: docker
+    directory: /projects/jackson-dataformat-xml
+    schedule:
+      interval: daily
+
+  - package-ecosystem: docker
+    directory: /projects/jackson-dataformats-binary
+    schedule:
+      interval: daily
+
+  - package-ecosystem: docker
+    directory: /projects/jackson-dataformats-text
+    schedule:
+      interval: daily
+
+  - package-ecosystem: docker
+    directory: /projects/jackson-datatype-joda
+    schedule:
+      interval: daily
+
+  - package-ecosystem: docker
+    directory: /projects/jackson-datatypes-collections
+    schedule:
+      interval: daily
+
+  - package-ecosystem: docker
+    directory: /projects/jackson-modules-java8
+    schedule:
+      interval: daily
+
+  - package-ecosystem: docker
+    directory: /projects/jakarta-mail-api
+    schedule:
+      interval: daily
+
+  - package-ecosystem: docker
+    directory: /projects/janet
+    schedule:
+      interval: daily
+
+  - package-ecosystem: docker
+    directory: /projects/janino
+    schedule:
+      interval: daily
+
+  - package-ecosystem: docker
+    directory: /projects/jansi
+    schedule:
+      interval: daily
+
+  - package-ecosystem: docker
+    directory: /projects/jansson
+    schedule:
+      interval: daily
+
+  - package-ecosystem: docker
+    directory: /projects/janus-gateway
+    schedule:
+      interval: daily
+
+  - package-ecosystem: docker
+    directory: /projects/java-diff-utils
+    schedule:
+      interval: daily
+
+  - package-ecosystem: docker
+    directory: /projects/java-example
+    schedule:
+      interval: daily
+
+  - package-ecosystem: docker
+    directory: /projects/java-jwt
+    schedule:
+      interval: daily
+
+  - package-ecosystem: docker
+    directory: /projects/java-uuid-generator
+    schedule:
+      interval: daily
+
+  - package-ecosystem: docker
+    directory: /projects/java-xmlbuilder
+    schedule:
+      interval: daily
+
+  - package-ecosystem: docker
+    directory: /projects/javacpp
+    schedule:
+      interval: daily
+
+  - package-ecosystem: docker
+    directory: /projects/javaparser
+    schedule:
+      interval: daily
+
+  - package-ecosystem: docker
+    directory: /projects/javapoet
+    schedule:
+      interval: daily
+
+  - package-ecosystem: docker
+    directory: /projects/javascript-example
+    schedule:
+      interval: daily
+
+  - package-ecosystem: npm
+    directory: /projects/javascript-example
+    schedule:
+      interval: daily
+
+  - package-ecosystem: docker
+    directory: /projects/javassist
+    schedule:
+      interval: daily
+
+  - package-ecosystem: docker
+    directory: /projects/javy
+    schedule:
+      interval: daily
+
+  - package-ecosystem: docker
+    directory: /projects/jaxb
+    schedule:
+      interval: daily
+
+  - package-ecosystem: docker
+    directory: /projects/jbig2dec
+    schedule:
+      interval: daily
+
+  - package-ecosystem: docker
+    directory: /projects/jboss-logging
+    schedule:
+      interval: daily
+
+  - package-ecosystem: docker
+    directory: /projects/jdom
+    schedule:
+      interval: daily
+
+  - package-ecosystem: docker
+    directory: /projects/jedi
+    schedule:
+      interval: daily
+
+  - package-ecosystem: docker
+    directory: /projects/jedis
+    schedule:
+      interval: daily
+
+  - package-ecosystem: docker
+    directory: /projects/jersey
+    schedule:
+      interval: daily
+
+  - package-ecosystem: docker
+    directory: /projects/jettison
+    schedule:
+      interval: daily
+
+  - package-ecosystem: docker
+    directory: /projects/jetty
+    schedule:
+      interval: daily
+
+  - package-ecosystem: docker
+    directory: /projects/jflex
+    schedule:
+      interval: daily
+
+  - package-ecosystem: docker
+    directory: /projects/jfreechart
+    schedule:
+      interval: daily
+
+  - package-ecosystem: docker
+    directory: /projects/jimfs
+    schedule:
+      interval: daily
+
+  - package-ecosystem: docker
+    directory: /projects/jimp
+    schedule:
+      interval: daily
+
+  - package-ecosystem: docker
+    directory: /projects/jinja2
+    schedule:
+      interval: daily
+
+  - package-ecosystem: docker
+    directory: /projects/jline3
+    schedule:
+      interval: daily
+
+  - package-ecosystem: docker
+    directory: /projects/jmespathpy
+    schedule:
+      interval: daily
+
+  - package-ecosystem: docker
+    directory: /projects/jmh
+    schedule:
+      interval: daily
+
+  - package-ecosystem: docker
+    directory: /projects/joblib
+    schedule:
+      interval: daily
+
+  - package-ecosystem: docker
+    directory: /projects/joda-convert
+    schedule:
+      interval: daily
+
+  - package-ecosystem: docker
+    directory: /projects/joda-time
+    schedule:
+      interval: daily
+
+  - package-ecosystem: docker
+    directory: /projects/jolt
+    schedule:
+      interval: daily
+
+  - package-ecosystem: docker
+    directory: /projects/joni
+    schedule:
+      interval: daily
+
+  - package-ecosystem: docker
+    directory: /projects/jooq
+    schedule:
+      interval: daily
+
+  - package-ecosystem: docker
+    directory: /projects/jopt-simple
+    schedule:
+      interval: daily
+
+  - package-ecosystem: docker
+    directory: /projects/jose4j
+    schedule:
+      interval: daily
+
+  - package-ecosystem: docker
+    directory: /projects/jpeg-js
+    schedule:
+      interval: daily
+
+  - package-ecosystem: docker
+    directory: /projects/jpegoptim
+    schedule:
+      interval: daily
+
+  - package-ecosystem: docker
+    directory: /projects/jq
+    schedule:
+      interval: daily
+
+  - package-ecosystem: docker
+    directory: /projects/js-yaml
+    schedule:
+      interval: daily
+
+  - package-ecosystem: docker
+    directory: /projects/jsc
+    schedule:
+      interval: daily
+
+  - package-ecosystem: docker
+    directory: /projects/jsch
+    schedule:
+      interval: daily
+
+  - package-ecosystem: docker
+    directory: /projects/jsemver
+    schedule:
+      interval: daily
+
+  - package-ecosystem: docker
+    directory: /projects/jsign
+    schedule:
+      interval: daily
+
+  - package-ecosystem: docker
+    directory: /projects/jsmin
+    schedule:
+      interval: daily
+
+  - package-ecosystem: docker
+    directory: /projects/json-c
+    schedule:
+      interval: daily
+
+  - package-ecosystem: docker
+    directory: /projects/json-flattener
+    schedule:
+      interval: daily
+
+  - package-ecosystem: docker
+    directory: /projects/json-java
+    schedule:
+      interval: daily
+
+  - package-ecosystem: docker
+    directory: /projects/json-patch
+    schedule:
+      interval: daily
+
+  - package-ecosystem: docker
+    directory: /projects/json-sanitizer
+    schedule:
+      interval: daily
+
+  - package-ecosystem: docker
+    directory: /projects/json-simple
+    schedule:
+      interval: daily
+
+  - package-ecosystem: docker
+    directory: /projects/json-smart-v2
+    schedule:
+      interval: daily
+
+  - package-ecosystem: docker
+    directory: /projects/json
+    schedule:
+      interval: daily
+
+  - package-ecosystem: docker
+    directory: /projects/json2avro
+    schedule:
+      interval: daily
+
+  - package-ecosystem: docker
+    directory: /projects/json5format
+    schedule:
+      interval: daily
+
+  - package-ecosystem: docker
+    directory: /projects/jsoncons
+    schedule:
+      interval: daily
+
+  - package-ecosystem: docker
+    directory: /projects/jsoncpp
+    schedule:
+      interval: daily
+
+  - package-ecosystem: docker
+    directory: /projects/jsonnet
+    schedule:
+      interval: daily
+
+  - package-ecosystem: docker
+    directory: /projects/jsonp-api
+    schedule:
+      interval: daily
+
+  - package-ecosystem: docker
+    directory: /projects/jsonparser
+    schedule:
+      interval: daily
+
+  - package-ecosystem: docker
+    directory: /projects/jsonpath
+    schedule:
+      interval: daily
+
+  - package-ecosystem: docker
+    directory: /projects/jsonpickle
+    schedule:
+      interval: daily
+
+  - package-ecosystem: docker
+    directory: /projects/jsonschema
+    schedule:
+      interval: daily
+
+  - package-ecosystem: docker
+    directory: /projects/jsoup
+    schedule:
+      interval: daily
+
+  - package-ecosystem: docker
+    directory: /projects/jsqlparser
+    schedule:
+      interval: daily
+
+  - package-ecosystem: docker
+    directory: /projects/jstl-api
+    schedule:
+      interval: daily
+
+  - package-ecosystem: docker
+    directory: /projects/jts
+    schedule:
+      interval: daily
+
+  - package-ecosystem: docker
+    directory: /projects/juju
+    schedule:
+      interval: daily
+
+  - package-ecosystem: docker
+    directory: /projects/jul-to-slf4j
+    schedule:
+      interval: daily
+
+  - package-ecosystem: docker
+    directory: /projects/junrar
+    schedule:
+      interval: daily
+
+  - package-ecosystem: docker
+    directory: /projects/jupyter-nbconvert
+    schedule:
+      interval: daily
+
+  - package-ecosystem: docker
+    directory: /projects/jupyter_server
+    schedule:
+      interval: daily
+
+  - package-ecosystem: docker
+    directory: /projects/jwt-verify-lib
+    schedule:
+      interval: daily
+
+  - package-ecosystem: docker
+    directory: /projects/jxls
+    schedule:
+      interval: daily
+
+  - package-ecosystem: docker
+    directory: /projects/kafka
+    schedule:
+      interval: daily
+
+  - package-ecosystem: docker
+    directory: /projects/kamailio
+    schedule:
+      interval: daily
+
+  - package-ecosystem: docker
+    directory: /projects/karchive
+    schedule:
+      interval: daily
+
+  - package-ecosystem: docker
+    directory: /projects/kcodecs
+    schedule:
+      interval: daily
+
+  - package-ecosystem: docker
+    directory: /projects/kde-thumbnailers
+    schedule:
+      interval: daily
+
+  - package-ecosystem: docker
+    directory: /projects/kea
+    schedule:
+      interval: daily
+
+  - package-ecosystem: docker
+    directory: /projects/keras
+    schedule:
+      interval: daily
+
+  - package-ecosystem: docker
+    directory: /projects/keycloak
+    schedule:
+      interval: daily
+
+  - package-ecosystem: docker
+    directory: /projects/keystone
+    schedule:
+      interval: daily
+
+  - package-ecosystem: docker
+    directory: /projects/kie-soup
+    schedule:
+      interval: daily
+
+  - package-ecosystem: docker
+    directory: /projects/kimageformats
+    schedule:
+      interval: daily
+
+  - package-ecosystem: docker
+    directory: /projects/kiwisolver
+    schedule:
+      interval: daily
+
+  - package-ecosystem: docker
+    directory: /projects/kmime
+    schedule:
+      interval: daily
+
+  - package-ecosystem: docker
+    directory: /projects/knative
+    schedule:
+      interval: daily
+
+  - package-ecosystem: docker
+    directory: /projects/knot-dns
+    schedule:
+      interval: daily
+
+  - package-ecosystem: docker
+    directory: /projects/krb5
+    schedule:
+      interval: daily
+
+  - package-ecosystem: docker
+    directory: /projects/kryo
+    schedule:
+      interval: daily
+
+  - package-ecosystem: docker
+    directory: /projects/kubearmor
+    schedule:
+      interval: daily
+
+  - package-ecosystem: docker
+    directory: /projects/kubeedge
+    schedule:
+      interval: daily
+
+  - package-ecosystem: docker
+    directory: /projects/kubeflow-katib
+    schedule:
+      interval: daily
+
+  - package-ecosystem: docker
+    directory: /projects/kubeflow-model-registry
+    schedule:
+      interval: daily
+
+  - package-ecosystem: docker
+    directory: /projects/kubeflow-pipelines
+    schedule:
+      interval: daily
+
+  - package-ecosystem: docker
+    directory: /projects/kubeflow-spark-operator
+    schedule:
+      interval: daily
+
+  - package-ecosystem: docker
+    directory: /projects/kubernetes-cluster-api
+    schedule:
+      interval: daily
+
+  - package-ecosystem: docker
+    directory: /projects/kubernetes
+    schedule:
+      interval: daily
+
+  - package-ecosystem: docker
+    directory: /projects/kubevirt
+    schedule:
+      interval: daily
+
+  - package-ecosystem: docker
+    directory: /projects/kyverno
+    schedule:
+      interval: daily
+
+  - package-ecosystem: docker
+    directory: /projects/lame
+    schedule:
+      interval: daily
+
+  - package-ecosystem: docker
+    directory: /projects/lark-parser
+    schedule:
+      interval: daily
+
+  - package-ecosystem: docker
+    directory: /projects/lcms
+    schedule:
+      interval: daily
+
+  - package-ecosystem: docker
+    directory: /projects/leptonica
+    schedule:
+      interval: daily
+
+  - package-ecosystem: docker
+    directory: /projects/leveldb
+    schedule:
+      interval: daily
+
+  - package-ecosystem: docker
+    directory: /projects/libaom
+    schedule:
+      interval: daily
+
+  - package-ecosystem: docker
+    directory: /projects/libarchive
+    schedule:
+      interval: daily
+
+  - package-ecosystem: docker
+    directory: /projects/libass
+    schedule:
+      interval: daily
+
+  - package-ecosystem: docker
+    directory: /projects/libavc
+    schedule:
+      interval: daily
+
+  - package-ecosystem: docker
+    directory: /projects/libavif
+    schedule:
+      interval: daily
+
+  - package-ecosystem: docker
+    directory: /projects/libbpf
+    schedule:
+      interval: daily
+
+  - package-ecosystem: docker
+    directory: /projects/libcacard
+    schedule:
+      interval: daily
+
+  - package-ecosystem: docker
+    directory: /projects/libcbor
+    schedule:
+      interval: daily
+
+  - package-ecosystem: docker
+    directory: /projects/libcoap
+    schedule:
+      interval: daily
+
+  - package-ecosystem: docker
+    directory: /projects/libconfig
+    schedule:
+      interval: daily
+
+  - package-ecosystem: docker
+    directory: /projects/libcst
+    schedule:
+      interval: daily
+
+  - package-ecosystem: docker
+    directory: /projects/libcue
+    schedule:
+      interval: daily
+
+  - package-ecosystem: docker
+    directory: /projects/libcups
+    schedule:
+      interval: daily
+
+  - package-ecosystem: docker
+    directory: /projects/libdwarf
+    schedule:
+      interval: daily
+
+  - package-ecosystem: docker
+    directory: /projects/libecc
+    schedule:
+      interval: daily
+
+  - package-ecosystem: docker
+    directory: /projects/libevent
+    schedule:
+      interval: daily
+
+  - package-ecosystem: docker
+    directory: /projects/libexif
+    schedule:
+      interval: daily
+
+  - package-ecosystem: docker
+    directory: /projects/libfdk-aac
+    schedule:
+      interval: daily
+
+  - package-ecosystem: docker
+    directory: /projects/libfido2
+    schedule:
+      interval: daily
+
+  - package-ecosystem: docker
+    directory: /projects/libfuse
+    schedule:
+      interval: daily
+
+  - package-ecosystem: docker
+    directory: /projects/libgd
+    schedule:
+      interval: daily
+
+  - package-ecosystem: docker
+    directory: /projects/libgit2
+    schedule:
+      interval: daily
+
+  - package-ecosystem: docker
+    directory: /projects/libheif
+    schedule:
+      interval: daily
+
+  - package-ecosystem: docker
+    directory: /projects/libhevc
+    schedule:
+      interval: daily
+
+  - package-ecosystem: docker
+    directory: /projects/libhtp
+    schedule:
+      interval: daily
+
+  - package-ecosystem: docker
+    directory: /projects/libical
+    schedule:
+      interval: daily
+
+  - package-ecosystem: docker
+    directory: /projects/libidn
+    schedule:
+      interval: daily
+
+  - package-ecosystem: docker
+    directory: /projects/libidn2
+    schedule:
+      interval: daily
+
+  - package-ecosystem: docker
+    directory: /projects/libiec61850
+    schedule:
+      interval: daily
+
+  - package-ecosystem: docker
+    directory: /projects/libigl
+    schedule:
+      interval: daily
+
+  - package-ecosystem: docker
+    directory: /projects/libjpeg-turbo
+    schedule:
+      interval: daily
+
+  - package-ecosystem: docker
+    directory: /projects/libjxl
+    schedule:
+      interval: daily
+
+  - package-ecosystem: docker
+    directory: /projects/libldac
+    schedule:
+      interval: daily
+
+  - package-ecosystem: docker
+    directory: /projects/liblouis
+    schedule:
+      interval: daily
+
+  - package-ecosystem: docker
+    directory: /projects/libmicrohttpd2
+    schedule:
+      interval: daily
+
+  - package-ecosystem: docker
+    directory: /projects/libmodbus
+    schedule:
+      interval: daily
+
+  - package-ecosystem: docker
+    directory: /projects/libmpeg2
+    schedule:
+      interval: daily
+
+  - package-ecosystem: docker
+    directory: /projects/liboqs
+    schedule:
+      interval: daily
+
+  - package-ecosystem: docker
+    directory: /projects/libpcap
+    schedule:
+      interval: daily
+
+  - package-ecosystem: docker
+    directory: /projects/libpg_query
+    schedule:
+      interval: daily
+
+  - package-ecosystem: docker
+    directory: /projects/libphonenumber
+    schedule:
+      interval: daily
+
+  - package-ecosystem: docker
+    directory: /projects/libplist
+    schedule:
+      interval: daily
+
+  - package-ecosystem: docker
+    directory: /projects/libpng-proto
+    schedule:
+      interval: daily
+
+  - package-ecosystem: docker
+    directory: /projects/libpng
+    schedule:
+      interval: daily
+
+  - package-ecosystem: docker
+    directory: /projects/libprotobuf-mutator
+    schedule:
+      interval: daily
+
+  - package-ecosystem: docker
+    directory: /projects/libpsl
+    schedule:
+      interval: daily
+
+  - package-ecosystem: docker
+    directory: /projects/libra
+    schedule:
+      interval: daily
+
+  - package-ecosystem: docker
+    directory: /projects/libraw
+    schedule:
+      interval: daily
+
+  - package-ecosystem: docker
+    directory: /projects/librawspeed
+    schedule:
+      interval: daily
+
+  - package-ecosystem: docker
+    directory: /projects/librdkafka
+    schedule:
+      interval: daily
+
+  - package-ecosystem: docker
+    directory: /projects/libredwg
+    schedule:
+      interval: daily
+
+  - package-ecosystem: docker
+    directory: /projects/libreoffice
+    schedule:
+      interval: daily
+
+  - package-ecosystem: docker
+    directory: /projects/libressl
+    schedule:
+      interval: daily
+
+  - package-ecosystem: docker
+    directory: /projects/librsvg
+    schedule:
+      interval: daily
+
+  - package-ecosystem: docker
+    directory: /projects/libsass
+    schedule:
+      interval: daily
+
+  - package-ecosystem: docker
+    directory: /projects/libsndfile
+    schedule:
+      interval: daily
+
+  - package-ecosystem: docker
+    directory: /projects/libsodium
+    schedule:
+      interval: daily
+
+  - package-ecosystem: docker
+    directory: /projects/libsoup
+    schedule:
+      interval: daily
+
+  - package-ecosystem: docker
+    directory: /projects/libspdm
+    schedule:
+      interval: daily
+
+  - package-ecosystem: docker
+    directory: /projects/libspectre
+    schedule:
+      interval: daily
+
+  - package-ecosystem: docker
+    directory: /projects/libspng
+    schedule:
+      interval: daily
+
+  - package-ecosystem: docker
+    directory: /projects/libsrtp
+    schedule:
+      interval: daily
+
+  - package-ecosystem: docker
+    directory: /projects/libssh
+    schedule:
+      interval: daily
+
+  - package-ecosystem: docker
+    directory: /projects/libssh2
+    schedule:
+      interval: daily
+
+  - package-ecosystem: docker
+    directory: /projects/libstdcpp
+    schedule:
+      interval: daily
+
+  - package-ecosystem: docker
+    directory: /projects/libtasn1
+    schedule:
+      interval: daily
+
+  - package-ecosystem: docker
+    directory: /projects/libteken
+    schedule:
+      interval: daily
+
+  - package-ecosystem: docker
+    directory: /projects/libtheora
+    schedule:
+      interval: daily
+
+  - package-ecosystem: docker
+    directory: /projects/libtiff
+    schedule:
+      interval: daily
+
+  - package-ecosystem: docker
+    directory: /projects/libtorrent
+    schedule:
+      interval: daily
+
+  - package-ecosystem: docker
+    directory: /projects/libtpms
+    schedule:
+      interval: daily
+
+  - package-ecosystem: docker
+    directory: /projects/libtsm
+    schedule:
+      interval: daily
+
+  - package-ecosystem: docker
+    directory: /projects/libucl
+    schedule:
+      interval: daily
+
+  - package-ecosystem: docker
+    directory: /projects/libultrahdr
+    schedule:
+      interval: daily
+
+  - package-ecosystem: docker
+    directory: /projects/libunwind
+    schedule:
+      interval: daily
+
+  - package-ecosystem: docker
+    directory: /projects/libusb
+    schedule:
+      interval: daily
+
+  - package-ecosystem: docker
+    directory: /projects/libvips
+    schedule:
+      interval: daily
+
+  - package-ecosystem: docker
+    directory: /projects/libvnc
+    schedule:
+      interval: daily
+
+  - package-ecosystem: docker
+    directory: /projects/libvpx
+    schedule:
+      interval: daily
+
+  - package-ecosystem: docker
+    directory: /projects/libwebp
+    schedule:
+      interval: daily
+
+  - package-ecosystem: docker
+    directory: /projects/libwebsockets
+    schedule:
+      interval: daily
+
+  - package-ecosystem: docker
+    directory: /projects/libxaac
+    schedule:
+      interval: daily
+
+  - package-ecosystem: docker
+    directory: /projects/libxls
+    schedule:
+      interval: daily
+
+  - package-ecosystem: docker
+    directory: /projects/libxlsxwriter
+    schedule:
+      interval: daily
+
+  - package-ecosystem: docker
+    directory: /projects/libxml2
+    schedule:
+      interval: daily
+
+  - package-ecosystem: docker
+    directory: /projects/libxslt
+    schedule:
+      interval: daily
+
+  - package-ecosystem: docker
+    directory: /projects/libyal
+    schedule:
+      interval: daily
+
+  - package-ecosystem: docker
+    directory: /projects/libyaml
+    schedule:
+      interval: daily
+
+  - package-ecosystem: docker
+    directory: /projects/libyang
+    schedule:
+      interval: daily
+
+  - package-ecosystem: docker
+    directory: /projects/libzip
+    schedule:
+      interval: daily
+
+  - package-ecosystem: docker
+    directory: /projects/libzmq
+    schedule:
+      interval: daily
+
+  - package-ecosystem: docker
+    directory: /projects/lighttpd
+    schedule:
+      interval: daily
+
+  - package-ecosystem: docker
+    directory: /projects/lima
+    schedule:
+      interval: daily
+
+  - package-ecosystem: docker
+    directory: /projects/linkerd2-proxy
+    schedule:
+      interval: daily
+
+  - package-ecosystem: docker
+    directory: /projects/linkerd2
+    schedule:
+      interval: daily
+
+  - package-ecosystem: docker
+    directory: /projects/lit
+    schedule:
+      interval: daily
+
+  - package-ecosystem: docker
+    directory: /projects/litmuschaos
+    schedule:
+      interval: daily
+
+  - package-ecosystem: docker
+    directory: /projects/llamacpp
+    schedule:
+      interval: daily
+
+  - package-ecosystem: docker
+    directory: /projects/lldb-eval
+    schedule:
+      interval: daily
+
+  - package-ecosystem: docker
+    directory: /projects/lldpd
+    schedule:
+      interval: daily
+
+  - package-ecosystem: docker
+    directory: /projects/llhttp
+    schedule:
+      interval: daily
+
+  - package-ecosystem: docker
+    directory: /projects/llvm
+    schedule:
+      interval: daily
+
+  - package-ecosystem: docker
+    directory: /projects/llvm_libcxx
+    schedule:
+      interval: daily
+
+  - package-ecosystem: docker
+    directory: /projects/llvm_libcxxabi
+    schedule:
+      interval: daily
+
+  - package-ecosystem: docker
+    directory: /projects/lodash
+    schedule:
+      interval: daily
+
+  - package-ecosystem: docker
+    directory: /projects/lodepng
+    schedule:
+      interval: daily
+
+  - package-ecosystem: docker
+    directory: /projects/log4j2
+    schedule:
+      interval: daily
+
+  - package-ecosystem: docker
+    directory: /projects/logback
+    schedule:
+      interval: daily
+
+  - package-ecosystem: docker
+    directory: /projects/loki
+    schedule:
+      interval: daily
+
+  - package-ecosystem: docker
+    directory: /projects/looker-sdk
+    schedule:
+      interval: daily
+
+  - package-ecosystem: docker
+    directory: /projects/lotus
+    schedule:
+      interval: daily
+
+  - package-ecosystem: docker
+    directory: /projects/lua-example
+    schedule:
+      interval: daily
+
+  - package-ecosystem: docker
+    directory: /projects/lua
+    schedule:
+      interval: daily
+
+  - package-ecosystem: docker
+    directory: /projects/lucene
+    schedule:
+      interval: daily
+
+  - package-ecosystem: docker
+    directory: /projects/lwan
+    schedule:
+      interval: daily
+
+  - package-ecosystem: docker
+    directory: /projects/lxc
+    schedule:
+      interval: daily
+
+  - package-ecosystem: docker
+    directory: /projects/lxml
+    schedule:
+      interval: daily
+
+  - package-ecosystem: docker
+    directory: /projects/lz4
+    schedule:
+      interval: daily
+
+  - package-ecosystem: docker
+    directory: /projects/lz4_flex
+    schedule:
+      interval: daily
+
+  - package-ecosystem: docker
+    directory: /projects/lzma
+    schedule:
+      interval: daily
+
+  - package-ecosystem: docker
+    directory: /projects/lzo
+    schedule:
+      interval: daily
+
+  - package-ecosystem: docker
+    directory: /projects/magic-enum
+    schedule:
+      interval: daily
+
+  - package-ecosystem: docker
+    directory: /projects/mako
+    schedule:
+      interval: daily
+
+  - package-ecosystem: docker
+    directory: /projects/mapserver
+    schedule:
+      interval: daily
+
+  - package-ecosystem: docker
+    directory: /projects/mariadb-connector-j
+    schedule:
+      interval: daily
+
+  - package-ecosystem: docker
+    directory: /projects/mariadb
+    schedule:
+      interval: daily
+
+  - package-ecosystem: docker
+    directory: /projects/markdown-it-py
+    schedule:
+      interval: daily
+
+  - package-ecosystem: docker
+    directory: /projects/markupsafe
+    schedule:
+      interval: daily
+
+  - package-ecosystem: docker
+    directory: /projects/matio
+    schedule:
+      interval: daily
+
+  - package-ecosystem: docker
+    directory: /projects/matplotlib
+    schedule:
+      interval: daily
+
+  - package-ecosystem: docker
+    directory: /projects/maven-model
+    schedule:
+      interval: daily
+
+  - package-ecosystem: docker
+    directory: /projects/maven
+    schedule:
+      interval: daily
+
+  - package-ecosystem: docker
+    directory: /projects/mbedtls
+    schedule:
+      interval: daily
+
+  - package-ecosystem: docker
+    directory: /projects/mccabe
+    schedule:
+      interval: daily
+
+  - package-ecosystem: docker
+    directory: /projects/md4c
+    schedule:
+      interval: daily
+
+  - package-ecosystem: docker
+    directory: /projects/mdbook-i18n-helpers
+    schedule:
+      interval: daily
+
+  - package-ecosystem: docker
+    directory: /projects/mdbtools
+    schedule:
+      interval: daily
+
+  - package-ecosystem: docker
+    directory: /projects/mdit-py-plugins
+    schedule:
+      interval: daily
+
+  - package-ecosystem: docker
+    directory: /projects/mdurl
+    schedule:
+      interval: daily
+
+  - package-ecosystem: docker
+    directory: /projects/memcached
+    schedule:
+      interval: daily
+
+  - package-ecosystem: docker
+    directory: /projects/mercurial
+    schedule:
+      interval: daily
+
+  - package-ecosystem: docker
+    directory: /projects/meshoptimizer
+    schedule:
+      interval: daily
+
+  - package-ecosystem: docker
+    directory: /projects/metadata-extractor
+    schedule:
+      interval: daily
+
+  - package-ecosystem: docker
+    directory: /projects/metallb
+    schedule:
+      interval: daily
+
+  - package-ecosystem: docker
+    directory: /projects/micronaut
+    schedule:
+      interval: daily
+
+  - package-ecosystem: docker
+    directory: /projects/migtd
+    schedule:
+      interval: daily
+
+  - package-ecosystem: docker
+    directory: /projects/minify
+    schedule:
+      interval: daily
+
+  - package-ecosystem: docker
+    directory: /projects/miniz
+    schedule:
+      interval: daily
+
+  - package-ecosystem: docker
+    directory: /projects/miniz_oxide
+    schedule:
+      interval: daily
+
+  - package-ecosystem: docker
+    directory: /projects/minizip
+    schedule:
+      interval: daily
+
+  - package-ecosystem: docker
+    directory: /projects/moby
+    schedule:
+      interval: daily
+
+  - package-ecosystem: docker
+    directory: /projects/model-transparency
+    schedule:
+      interval: daily
+
+  - package-ecosystem: docker
+    directory: /projects/monero
+    schedule:
+      interval: daily
+
+  - package-ecosystem: docker
+    directory: /projects/mongo-go-driver
+    schedule:
+      interval: daily
+
+  - package-ecosystem: docker
+    directory: /projects/mongoose
+    schedule:
+      interval: daily
+
+  - package-ecosystem: docker
+    directory: /projects/more-itertools
+    schedule:
+      interval: daily
+
+  - package-ecosystem: docker
+    directory: /projects/mosh
+    schedule:
+      interval: daily
+
+  - package-ecosystem: docker
+    directory: /projects/mosquitto
+    schedule:
+      interval: daily
+
+  - package-ecosystem: docker
+    directory: /projects/mp4parse-rust
+    schedule:
+      interval: daily
+
+  - package-ecosystem: docker
+    directory: /projects/mp4san
+    schedule:
+      interval: daily
+
+  - package-ecosystem: docker
+    directory: /projects/mpg123
+    schedule:
+      interval: daily
+
+  - package-ecosystem: docker
+    directory: /projects/mpv
+    schedule:
+      interval: daily
+
+  - package-ecosystem: docker
+    directory: /projects/mrab-regex
+    schedule:
+      interval: daily
+
+  - package-ecosystem: docker
+    directory: /projects/mruby
+    schedule:
+      interval: daily
+
+  - package-ecosystem: docker
+    directory: /projects/ms-tpm-20-ref
+    schedule:
+      interval: daily
+
+  - package-ecosystem: docker
+    directory: /projects/msal
+    schedule:
+      interval: daily
+
+  - package-ecosystem: docker
+    directory: /projects/msgpack-c
+    schedule:
+      interval: daily
+
+  - package-ecosystem: docker
+    directory: /projects/msgpack-python
+    schedule:
+      interval: daily
+
+  - package-ecosystem: docker
+    directory: /projects/msquic
+    schedule:
+      interval: daily
+
+  - package-ecosystem: docker
+    directory: /projects/mtail
+    schedule:
+      interval: daily
+
+  - package-ecosystem: docker
+    directory: /projects/muduo
+    schedule:
+      interval: daily
+
+  - package-ecosystem: docker
+    directory: /projects/multidict
+    schedule:
+      interval: daily
+
+  - package-ecosystem: docker
+    directory: /projects/multierr
+    schedule:
+      interval: daily
+
+  - package-ecosystem: docker
+    directory: /projects/muparser
+    schedule:
+      interval: daily
+
+  - package-ecosystem: docker
+    directory: /projects/mupdf
+    schedule:
+      interval: daily
+
+  - package-ecosystem: docker
+    directory: /projects/mutagen
+    schedule:
+      interval: daily
+
+  - package-ecosystem: docker
+    directory: /projects/mvel
+    schedule:
+      interval: daily
+
+  - package-ecosystem: docker
+    directory: /projects/mxj
+    schedule:
+      interval: daily
+
+  - package-ecosystem: docker
+    directory: /projects/myanmar-tools
+    schedule:
+      interval: daily
+
+  - package-ecosystem: docker
+    directory: /projects/mybatis-3
+    schedule:
+      interval: daily
+
+  - package-ecosystem: docker
+    directory: /projects/mysql-connector-j
+    schedule:
+      interval: daily
+
+  - package-ecosystem: docker
+    directory: /projects/mysql-server
+    schedule:
+      interval: daily
+
+  - package-ecosystem: docker
+    directory: /projects/naga
+    schedule:
+      interval: daily
+
+  - package-ecosystem: docker
+    directory: /projects/nanopb
+    schedule:
+      interval: daily
+
+  - package-ecosystem: docker
+    directory: /projects/nats
+    schedule:
+      interval: daily
+
+  - package-ecosystem: docker
+    directory: /projects/nbclassic
+    schedule:
+      interval: daily
+
+  - package-ecosystem: docker
+    directory: /projects/nbformat
+    schedule:
+      interval: daily
+
+  - package-ecosystem: docker
+    directory: /projects/nccl
+    schedule:
+      interval: daily
+
+  - package-ecosystem: docker
+    directory: /projects/ndpi
+    schedule:
+      interval: daily
+
+  - package-ecosystem: docker
+    directory: /projects/neomutt
+    schedule:
+      interval: daily
+
+  - package-ecosystem: docker
+    directory: /projects/neqo
+    schedule:
+      interval: daily
+
+  - package-ecosystem: docker
+    directory: /projects/nestegg
+    schedule:
+      interval: daily
+
+  - package-ecosystem: docker
+    directory: /projects/net-snmp
+    schedule:
+      interval: daily
+
+  - package-ecosystem: docker
+    directory: /projects/netaddr-py
+    schedule:
+      interval: daily
+
+  - package-ecosystem: docker
+    directory: /projects/netcdf
+    schedule:
+      interval: daily
+
+  - package-ecosystem: docker
+    directory: /projects/nettle
+    schedule:
+      interval: daily
+
+  - package-ecosystem: docker
+    directory: /projects/netty-tcnative
+    schedule:
+      interval: daily
+
+  - package-ecosystem: docker
+    directory: /projects/netty
+    schedule:
+      interval: daily
+
+  - package-ecosystem: docker
+    directory: /projects/networkx
+    schedule:
+      interval: daily
+
+  - package-ecosystem: docker
+    directory: /projects/nfstream
+    schedule:
+      interval: daily
+
+  - package-ecosystem: docker
+    directory: /projects/nghttp2
+    schedule:
+      interval: daily
+
+  - package-ecosystem: docker
+    directory: /projects/nginx
+    schedule:
+      interval: daily
+
+  - package-ecosystem: docker
+    directory: /projects/ngolo-fuzzing-x
+    schedule:
+      interval: daily
+
+  - package-ecosystem: docker
+    directory: /projects/ngolo-fuzzing
+    schedule:
+      interval: daily
+
+  - package-ecosystem: docker
+    directory: /projects/nimbus-jwt
+    schedule:
+      interval: daily
+
+  - package-ecosystem: docker
+    directory: /projects/ninja
+    schedule:
+      interval: daily
+
+  - package-ecosystem: docker
+    directory: /projects/njs
+    schedule:
+      interval: daily
+
+  - package-ecosystem: docker
+    directory: /projects/node-xml2js
+    schedule:
+      interval: daily
+
+  - package-ecosystem: docker
+    directory: /projects/nodejs
+    schedule:
+      interval: daily
+
+  - package-ecosystem: docker
+    directory: /projects/nokogiri
+    schedule:
+      interval: daily
+
+  - package-ecosystem: docker
+    directory: /projects/nom
+    schedule:
+      interval: daily
+
+  - package-ecosystem: docker
+    directory: /projects/notary
+    schedule:
+      interval: daily
+
+  - package-ecosystem: docker
+    directory: /projects/nss
+    schedule:
+      interval: daily
+
+  - package-ecosystem: docker
+    directory: /projects/ntlm-auth
+    schedule:
+      interval: daily
+
+  - package-ecosystem: docker
+    directory: /projects/ntlm2
+    schedule:
+      interval: daily
+
+  - package-ecosystem: docker
+    directory: /projects/ntopng
+    schedule:
+      interval: daily
+
+  - package-ecosystem: docker
+    directory: /projects/ntp
+    schedule:
+      interval: daily
+
+  - package-ecosystem: docker
+    directory: /projects/ntpsec
+    schedule:
+      interval: daily
+
+  - package-ecosystem: docker
+    directory: /projects/num-bigint
+    schedule:
+      interval: daily
+
+  - package-ecosystem: docker
+    directory: /projects/numactl
+    schedule:
+      interval: daily
+
+  - package-ecosystem: docker
+    directory: /projects/numexpr
+    schedule:
+      interval: daily
+
+  - package-ecosystem: docker
+    directory: /projects/numpy
+    schedule:
+      interval: daily
+
+  - package-ecosystem: docker
+    directory: /projects/oak
+    schedule:
+      interval: daily
+
+  - package-ecosystem: docker
+    directory: /projects/oatpp
+    schedule:
+      interval: daily
+
+  - package-ecosystem: docker
+    directory: /projects/oauth2
+    schedule:
+      interval: daily
+
+  - package-ecosystem: docker
+    directory: /projects/oauthlib
+    schedule:
+      interval: daily
+
+  - package-ecosystem: docker
+    directory: /projects/ogre
+    schedule:
+      interval: daily
+
+  - package-ecosystem: docker
+    directory: /projects/ohc
+    schedule:
+      interval: daily
+
+  - package-ecosystem: docker
+    directory: /projects/okhttp
+    schedule:
+      interval: daily
+
+  - package-ecosystem: docker
+    directory: /projects/olefile
+    schedule:
+      interval: daily
+
+  - package-ecosystem: docker
+    directory: /projects/onednn
+    schedule:
+      interval: daily
+
+  - package-ecosystem: docker
+    directory: /projects/onnx
+    schedule:
+      interval: daily
+
+  - package-ecosystem: docker
+    directory: /projects/open-json
+    schedule:
+      interval: daily
+
+  - package-ecosystem: docker
+    directory: /projects/open5gs
+    schedule:
+      interval: daily
+
+  - package-ecosystem: docker
+    directory: /projects/open62541
+    schedule:
+      interval: daily
+
+  - package-ecosystem: docker
+    directory: /projects/openapi-schema-validator
+    schedule:
+      interval: daily
+
+  - package-ecosystem: docker
+    directory: /projects/openbabel
+    schedule:
+      interval: daily
+
+  - package-ecosystem: docker
+    directory: /projects/opencensus-cpp
+    schedule:
+      interval: daily
+
+  - package-ecosystem: docker
+    directory: /projects/opencensus-go
+    schedule:
+      interval: daily
+
+  - package-ecosystem: docker
+    directory: /projects/opencensus-java
+    schedule:
+      interval: daily
+
+  - package-ecosystem: docker
+    directory: /projects/opencensus-python
+    schedule:
+      interval: daily
+
+  - package-ecosystem: docker
+    directory: /projects/opencsv
+    schedule:
+      interval: daily
+
+  - package-ecosystem: docker
+    directory: /projects/opencv
+    schedule:
+      interval: daily
+
+  - package-ecosystem: docker
+    directory: /projects/opendal
+    schedule:
+      interval: daily
+
+  - package-ecosystem: docker
+    directory: /projects/opendnp3
+    schedule:
+      interval: daily
+
+  - package-ecosystem: docker
+    directory: /projects/openexr
+    schedule:
+      interval: daily
+
+  - package-ecosystem: docker
+    directory: /projects/openfga
+    schedule:
+      interval: daily
+
+  - package-ecosystem: docker
+    directory: /projects/openh264
+    schedule:
+      interval: daily
+
+  - package-ecosystem: docker
+    directory: /projects/openjpeg
+    schedule:
+      interval: daily
+
+  - package-ecosystem: docker
+    directory: /projects/openjph
+    schedule:
+      interval: daily
+
+  - package-ecosystem: docker
+    directory: /projects/openkruise
+    schedule:
+      interval: daily
+
+  - package-ecosystem: docker
+    directory: /projects/opennavsurf-bag
+    schedule:
+      interval: daily
+
+  - package-ecosystem: docker
+    directory: /projects/openpyxl
+    schedule:
+      interval: daily
+
+  - package-ecosystem: docker
+    directory: /projects/opensc
+    schedule:
+      interval: daily
+
+  - package-ecosystem: docker
+    directory: /projects/opensips
+    schedule:
+      interval: daily
+
+  - package-ecosystem: docker
+    directory: /projects/opensk
+    schedule:
+      interval: daily
+
+  - package-ecosystem: docker
+    directory: /projects/openssh
+    schedule:
+      interval: daily
+
+  - package-ecosystem: docker
+    directory: /projects/openssl
+    schedule:
+      interval: daily
+
+  - package-ecosystem: docker
+    directory: /projects/opentelemetry-go-contrib
+    schedule:
+      interval: daily
+
+  - package-ecosystem: docker
+    directory: /projects/opentelemetry-go
+    schedule:
+      interval: daily
+
+  - package-ecosystem: docker
+    directory: /projects/opentelemetry
+    schedule:
+      interval: daily
+
+  - package-ecosystem: docker
+    directory: /projects/openthread
+    schedule:
+      interval: daily
+
+  - package-ecosystem: docker
+    directory: /projects/openvpn
+    schedule:
+      interval: daily
+
+  - package-ecosystem: docker
+    directory: /projects/openvswitch
+    schedule:
+      interval: daily
+
+  - package-ecosystem: docker
+    directory: /projects/openweave
+    schedule:
+      interval: daily
+
+  - package-ecosystem: docker
+    directory: /projects/openyurt
+    schedule:
+      interval: daily
+
+  - package-ecosystem: docker
+    directory: /projects/opt_einsum
+    schedule:
+      interval: daily
+
+  - package-ecosystem: docker
+    directory: /projects/opus
+    schedule:
+      interval: daily
+
+  - package-ecosystem: docker
+    directory: /projects/opusfile
+    schedule:
+      interval: daily
+
+  - package-ecosystem: docker
+    directory: /projects/oracle-py-cx
+    schedule:
+      interval: daily
+
+  - package-ecosystem: docker
+    directory: /projects/orjson
+    schedule:
+      interval: daily
+
+  - package-ecosystem: docker
+    directory: /projects/oscrypto
+    schedule:
+      interval: daily
+
+  - package-ecosystem: docker
+    directory: /projects/osgi
+    schedule:
+      interval: daily
+
+  - package-ecosystem: docker
+    directory: /projects/osquery
+    schedule:
+      interval: daily
+
+  - package-ecosystem: docker
+    directory: /projects/oss-fuzz-example
+    schedule:
+      interval: daily
+
+  - package-ecosystem: docker
+    directory: /projects/ossf-scorecard
+    schedule:
+      interval: daily
+
+  - package-ecosystem: docker
+    directory: /projects/ostree
+    schedule:
+      interval: daily
+
+  - package-ecosystem: docker
+    directory: /projects/ots
+    schedule:
+      interval: daily
+
+  - package-ecosystem: docker
+    directory: /projects/ox-ruby
+    schedule:
+      interval: daily
+
+  - package-ecosystem: docker
+    directory: /projects/oxia
+    schedule:
+      interval: daily
+
+  - package-ecosystem: docker
+    directory: /projects/p11-kit
+    schedule:
+      interval: daily
+
+  - package-ecosystem: docker
+    directory: /projects/p9
+    schedule:
+      interval: daily
+
+  - package-ecosystem: docker
+    directory: /projects/pacemaker
+    schedule:
+      interval: daily
+
+  - package-ecosystem: docker
+    directory: /projects/packaging
+    schedule:
+      interval: daily
+
+  - package-ecosystem: docker
+    directory: /projects/pako
+    schedule:
+      interval: daily
+
+  - package-ecosystem: docker
+    directory: /projects/pandas
+    schedule:
+      interval: daily
+
+  - package-ecosystem: docker
+    directory: /projects/paramiko
+    schedule:
+      interval: daily
+
+  - package-ecosystem: docker
+    directory: /projects/parse
+    schedule:
+      interval: daily
+
+  - package-ecosystem: docker
+    directory: /projects/parsimonious
+    schedule:
+      interval: daily
+
+  - package-ecosystem: docker
+    directory: /projects/parso
+    schedule:
+      interval: daily
+
+  - package-ecosystem: docker
+    directory: /projects/pasta
+    schedule:
+      interval: daily
+
+  - package-ecosystem: docker
+    directory: /projects/pathlib2
+    schedule:
+      interval: daily
+
+  - package-ecosystem: docker
+    directory: /projects/pborman-uuid
+    schedule:
+      interval: daily
+
+  - package-ecosystem: docker
+    directory: /projects/pcapplusplus
+    schedule:
+      interval: daily
+
+  - package-ecosystem: docker
+    directory: /projects/pcl
+    schedule:
+      interval: daily
+
+  - package-ecosystem: docker
+    directory: /projects/pcre2
+    schedule:
+      interval: daily
+
+  - package-ecosystem: docker
+    directory: /projects/pdf-js
+    schedule:
+      interval: daily
+
+  - package-ecosystem: docker
+    directory: /projects/pdfbox
+    schedule:
+      interval: daily
+
+  - package-ecosystem: docker
+    directory: /projects/pdfminersix
+    schedule:
+      interval: daily
+
+  - package-ecosystem: docker
+    directory: /projects/pdfplumber
+    schedule:
+      interval: daily
+
+  - package-ecosystem: docker
+    directory: /projects/pdoc
+    schedule:
+      interval: daily
+
+  - package-ecosystem: docker
+    directory: /projects/pem
+    schedule:
+      interval: daily
+
+  - package-ecosystem: docker
+    directory: /projects/pendulum
+    schedule:
+      interval: daily
+
+  - package-ecosystem: docker
+    directory: /projects/perfetto
+    schedule:
+      interval: daily
+
+  - package-ecosystem: docker
+    directory: /projects/pest
+    schedule:
+      interval: daily
+
+  - package-ecosystem: docker
+    directory: /projects/pffft
+    schedule:
+      interval: daily
+
+  - package-ecosystem: docker
+    directory: /projects/phmap
+    schedule:
+      interval: daily
+
+  - package-ecosystem: docker
+    directory: /projects/phosphor-host-ipmid
+    schedule:
+      interval: daily
+
+  - package-ecosystem: docker
+    directory: /projects/php
+    schedule:
+      interval: daily
+
+  - package-ecosystem: docker
+    directory: /projects/picotls
+    schedule:
+      interval: daily
+
+  - package-ecosystem: docker
+    directory: /projects/pidgin
+    schedule:
+      interval: daily
+
+  - package-ecosystem: docker
+    directory: /projects/piex
+    schedule:
+      interval: daily
+
+  - package-ecosystem: docker
+    directory: /projects/pigweed
+    schedule:
+      interval: daily
+
+  - package-ecosystem: docker
+    directory: /projects/pikepdf
+    schedule:
+      interval: daily
+
+  - package-ecosystem: docker
+    directory: /projects/pillow
+    schedule:
+      interval: daily
+
+  - package-ecosystem: docker
+    directory: /projects/pip
+    schedule:
+      interval: daily
+
+  - package-ecosystem: docker
+    directory: /projects/pistache
+    schedule:
+      interval: daily
+
+  - package-ecosystem: docker
+    directory: /projects/pjsip
+    schedule:
+      interval: daily
+
+  - package-ecosystem: docker
+    directory: /projects/plan9port
+    schedule:
+      interval: daily
+
+  - package-ecosystem: docker
+    directory: /projects/plexus-utils
+    schedule:
+      interval: daily
+
+  - package-ecosystem: docker
+    directory: /projects/ply
+    schedule:
+      interval: daily
+
+  - package-ecosystem: docker
+    directory: /projects/pngquant
+    schedule:
+      interval: daily
+
+  - package-ecosystem: docker
+    directory: /projects/poco
+    schedule:
+      interval: daily
+
+  - package-ecosystem: docker
+    directory: /projects/poppler
+    schedule:
+      interval: daily
+
+  - package-ecosystem: docker
+    directory: /projects/postcss
+    schedule:
+      interval: daily
+
+  - package-ecosystem: docker
+    directory: /projects/postfix
+    schedule:
+      interval: daily
+
+  - package-ecosystem: docker
+    directory: /projects/postgis
+    schedule:
+      interval: daily
+
+  - package-ecosystem: docker
+    directory: /projects/postgresql
+    schedule:
+      interval: daily
+
+  - package-ecosystem: docker
+    directory: /projects/powerdns
+    schedule:
+      interval: daily
+
+  - package-ecosystem: docker
+    directory: /projects/powsybl-java
+    schedule:
+      interval: daily
+
+  - package-ecosystem: docker
+    directory: /projects/presto
+    schedule:
+      interval: daily
+
+  - package-ecosystem: docker
+    directory: /projects/proftpd
+    schedule:
+      interval: daily
+
+  - package-ecosystem: docker
+    directory: /projects/proj4
+    schedule:
+      interval: daily
+
+  - package-ecosystem: docker
+    directory: /projects/prometheus
+    schedule:
+      interval: daily
+
+  - package-ecosystem: docker
+    directory: /projects/promise-polyfill
+    schedule:
+      interval: daily
+
+  - package-ecosystem: docker
+    directory: /projects/prost
+    schedule:
+      interval: daily
+
+  - package-ecosystem: docker
+    directory: /projects/proto-plus-python
+    schedule:
+      interval: daily
+
+  - package-ecosystem: docker
+    directory: /projects/protobuf-c
+    schedule:
+      interval: daily
+
+  - package-ecosystem: docker
+    directory: /projects/protobuf-java
+    schedule:
+      interval: daily
+
+  - package-ecosystem: docker
+    directory: /projects/protobuf-js
+    schedule:
+      interval: daily
+
+  - package-ecosystem: docker
+    directory: /projects/protobuf-python
+    schedule:
+      interval: daily
+
+  - package-ecosystem: docker
+    directory: /projects/protoc-gen-validate
+    schedule:
+      interval: daily
+
+  - package-ecosystem: docker
+    directory: /projects/protocompile
+    schedule:
+      interval: daily
+
+  - package-ecosystem: docker
+    directory: /projects/proton-bridge
+    schedule:
+      interval: daily
+
+  - package-ecosystem: docker
+    directory: /projects/proxygen
+    schedule:
+      interval: daily
+
+  - package-ecosystem: docker
+    directory: /projects/psqlparse
+    schedule:
+      interval: daily
+
+  - package-ecosystem: docker
+    directory: /projects/psutil
+    schedule:
+      interval: daily
+
+  - package-ecosystem: docker
+    directory: /projects/psycopg2
+    schedule:
+      interval: daily
+
+  - package-ecosystem: docker
+    directory: /projects/publicsuffix-list
+    schedule:
+      interval: daily
+
+  - package-ecosystem: docker
+    directory: /projects/pugixml
+    schedule:
+      interval: daily
+
+  - package-ecosystem: docker
+    directory: /projects/pulldown-cmark
+    schedule:
+      interval: daily
+
+  - package-ecosystem: docker
+    directory: /projects/pulumi
+    schedule:
+      interval: daily
+
+  - package-ecosystem: docker
+    directory: /projects/pupnp
+    schedule:
+      interval: daily
+
+  - package-ecosystem: docker
+    directory: /projects/py-serde
+    schedule:
+      interval: daily
+
+  - package-ecosystem: docker
+    directory: /projects/pyasn1-modules
+    schedule:
+      interval: daily
+
+  - package-ecosystem: docker
+    directory: /projects/pyasn1
+    schedule:
+      interval: daily
+
+  - package-ecosystem: docker
+    directory: /projects/pybind11
+    schedule:
+      interval: daily
+
+  - package-ecosystem: docker
+    directory: /projects/pycparser
+    schedule:
+      interval: daily
+
+  - package-ecosystem: docker
+    directory: /projects/pycrypto
+    schedule:
+      interval: daily
+
+  - package-ecosystem: docker
+    directory: /projects/pycryptodome
+    schedule:
+      interval: daily
+
+  - package-ecosystem: docker
+    directory: /projects/pycups
+    schedule:
+      interval: daily
+
+  - package-ecosystem: docker
+    directory: /projects/pydantic
+    schedule:
+      interval: daily
+
+  - package-ecosystem: docker
+    directory: /projects/pydateutil
+    schedule:
+      interval: daily
+
+  - package-ecosystem: docker
+    directory: /projects/pygments
+    schedule:
+      interval: daily
+
+  - package-ecosystem: docker
+    directory: /projects/pyjson5
+    schedule:
+      interval: daily
+
+  - package-ecosystem: docker
+    directory: /projects/pyjwt
+    schedule:
+      interval: daily
+
+  - package-ecosystem: docker
+    directory: /projects/pymysql
+    schedule:
+      interval: daily
+
+  - package-ecosystem: docker
+    directory: /projects/pynacl
+    schedule:
+      interval: daily
+
+  - package-ecosystem: docker
+    directory: /projects/pyodbc
+    schedule:
+      interval: daily
+
+  - package-ecosystem: docker
+    directory: /projects/pyparsing
+    schedule:
+      interval: daily
+
+  - package-ecosystem: docker
+    directory: /projects/pypy3
+    schedule:
+      interval: daily
+
+  - package-ecosystem: docker
+    directory: /projects/pyrsistent
+    schedule:
+      interval: daily
+
+  - package-ecosystem: docker
+    directory: /projects/pytables
+    schedule:
+      interval: daily
+
+  - package-ecosystem: docker
+    directory: /projects/pytest-py
+    schedule:
+      interval: daily
+
+  - package-ecosystem: docker
+    directory: /projects/python-ecdsa
+    schedule:
+      interval: daily
+
+  - package-ecosystem: docker
+    directory: /projects/python-email-validator
+    schedule:
+      interval: daily
+
+  - package-ecosystem: docker
+    directory: /projects/python-fastjsonschema
+    schedule:
+      interval: daily
+
+  - package-ecosystem: docker
+    directory: /projects/python-future
+    schedule:
+      interval: daily
+
+  - package-ecosystem: docker
+    directory: /projects/python-graphviz
+    schedule:
+      interval: daily
+
+  - package-ecosystem: docker
+    directory: /projects/python-hyperlink
+    schedule:
+      interval: daily
+
+  - package-ecosystem: docker
+    directory: /projects/python-jose
+    schedule:
+      interval: daily
+
+  - package-ecosystem: docker
+    directory: /projects/python-lz4
+    schedule:
+      interval: daily
+
+  - package-ecosystem: docker
+    directory: /projects/python-markdown
+    schedule:
+      interval: daily
+
+  - package-ecosystem: docker
+    directory: /projects/python-markdownify
+    schedule:
+      interval: daily
+
+  - package-ecosystem: docker
+    directory: /projects/python-multipart
+    schedule:
+      interval: daily
+
+  - package-ecosystem: docker
+    directory: /projects/python-nameparser
+    schedule:
+      interval: daily
+
+  - package-ecosystem: docker
+    directory: /projects/python-nvd3
+    schedule:
+      interval: daily
+
+  - package-ecosystem: docker
+    directory: /projects/python-pathspec
+    schedule:
+      interval: daily
+
+  - package-ecosystem: docker
+    directory: /projects/python-phonenumbers
+    schedule:
+      interval: daily
+
+  - package-ecosystem: docker
+    directory: /projects/python-prompt-toolkit
+    schedule:
+      interval: daily
+
+  - package-ecosystem: docker
+    directory: /projects/python-pypdf
+    schedule:
+      interval: daily
+
+  - package-ecosystem: docker
+    directory: /projects/python-rison
+    schedule:
+      interval: daily
+
+  - package-ecosystem: docker
+    directory: /projects/python-rsa
+    schedule:
+      interval: daily
+
+  - package-ecosystem: docker
+    directory: /projects/python-tabulate
+    schedule:
+      interval: daily
+
+  - package-ecosystem: docker
+    directory: /projects/python3-libraries
+    schedule:
+      interval: daily
+
+  - package-ecosystem: docker
+    directory: /projects/python3-openid
+    schedule:
+      interval: daily
+
+  - package-ecosystem: docker
+    directory: /projects/pytz
+    schedule:
+      interval: daily
+
+  - package-ecosystem: docker
+    directory: /projects/pyvex
+    schedule:
+      interval: daily
+
+  - package-ecosystem: docker
+    directory: /projects/pyxdg
+    schedule:
+      interval: daily
+
+  - package-ecosystem: docker
+    directory: /projects/pyyaml
+    schedule:
+      interval: daily
+
+  - package-ecosystem: docker
+    directory: /projects/pyzmq
+    schedule:
+      interval: daily
+
+  - package-ecosystem: docker
+    directory: /projects/qcms
+    schedule:
+      interval: daily
+
+  - package-ecosystem: docker
+    directory: /projects/qdox
+    schedule:
+      interval: daily
+
+  - package-ecosystem: docker
+    directory: /projects/qemu
+    schedule:
+      interval: daily
+
+  - package-ecosystem: docker
+    directory: /projects/qpdf
+    schedule:
+      interval: daily
+
+  - package-ecosystem: docker
+    directory: /projects/qpid-proton
+    schedule:
+      interval: daily
+
+  - package-ecosystem: docker
+    directory: /projects/qt
+    schedule:
+      interval: daily
+
+  - package-ecosystem: docker
+    directory: /projects/quantlib
+    schedule:
+      interval: daily
+
+  - package-ecosystem: docker
+    directory: /projects/quartz
+    schedule:
+      interval: daily
+
+  - package-ecosystem: docker
+    directory: /projects/qubes-os
+    schedule:
+      interval: daily
+
+  - package-ecosystem: docker
+    directory: /projects/quic-go
+    schedule:
+      interval: daily
+
+  - package-ecosystem: docker
+    directory: /projects/quiche-cloudflare
+    schedule:
+      interval: daily
+
+  - package-ecosystem: docker
+    directory: /projects/quiche
+    schedule:
+      interval: daily
+
+  - package-ecosystem: docker
+    directory: /projects/quick-xml
+    schedule:
+      interval: daily
+
+  - package-ecosystem: docker
+    directory: /projects/quickjs
+    schedule:
+      interval: daily
+
+  - package-ecosystem: docker
+    directory: /projects/rabbitmq-c
+    schedule:
+      interval: daily
+
+  - package-ecosystem: docker
+    directory: /projects/radare2
+    schedule:
+      interval: daily
+
+  - package-ecosystem: docker
+    directory: /projects/radon
+    schedule:
+      interval: daily
+
+  - package-ecosystem: docker
+    directory: /projects/radvd
+    schedule:
+      interval: daily
+
+  - package-ecosystem: docker
+    directory: /projects/rapidjson
+    schedule:
+      interval: daily
+
+  - package-ecosystem: docker
+    directory: /projects/rauc
+    schedule:
+      interval: daily
+
+  - package-ecosystem: docker
+    directory: /projects/rdf4j
+    schedule:
+      interval: daily
+
+  - package-ecosystem: docker
+    directory: /projects/rdkit
+    schedule:
+      interval: daily
+
+  - package-ecosystem: docker
+    directory: /projects/re2
+    schedule:
+      interval: daily
+
+  - package-ecosystem: docker
+    directory: /projects/readstat
+    schedule:
+      interval: daily
+
+  - package-ecosystem: docker
+    directory: /projects/redis-py
+    schedule:
+      interval: daily
+
+  - package-ecosystem: docker
+    directory: /projects/redis-rs
+    schedule:
+      interval: daily
+
+  - package-ecosystem: docker
+    directory: /projects/redux
+    schedule:
+      interval: daily
+
+  - package-ecosystem: docker
+    directory: /projects/reflections
+    schedule:
+      interval: daily
+
+  - package-ecosystem: docker
+    directory: /projects/rekor
+    schedule:
+      interval: daily
+
+  - package-ecosystem: docker
+    directory: /projects/relic
+    schedule:
+      interval: daily
+
+  - package-ecosystem: docker
+    directory: /projects/reload4j
+    schedule:
+      interval: daily
+
+  - package-ecosystem: docker
+    directory: /projects/requests
+    schedule:
+      interval: daily
+
+  - package-ecosystem: docker
+    directory: /projects/resiprocate
+    schedule:
+      interval: daily
+
+  - package-ecosystem: docker
+    directory: /projects/retrofit
+    schedule:
+      interval: daily
+
+  - package-ecosystem: docker
+    directory: /projects/retry
+    schedule:
+      interval: daily
+
+  - package-ecosystem: docker
+    directory: /projects/rfc3967
+    schedule:
+      interval: daily
+
+  - package-ecosystem: docker
+    directory: /projects/rhai
+    schedule:
+      interval: daily
+
+  - package-ecosystem: docker
+    directory: /projects/rhino
+    schedule:
+      interval: daily
+
+  - package-ecosystem: docker
+    directory: /projects/rich
+    schedule:
+      interval: daily
+
+  - package-ecosystem: docker
+    directory: /projects/rnp
+    schedule:
+      interval: daily
+
+  - package-ecosystem: docker
+    directory: /projects/roaring-bitmap
+    schedule:
+      interval: daily
+
+  - package-ecosystem: docker
+    directory: /projects/rocksdb
+    schedule:
+      interval: daily
+
+  - package-ecosystem: docker
+    directory: /projects/rome
+    schedule:
+      interval: daily
+
+  - package-ecosystem: docker
+    directory: /projects/ron
+    schedule:
+      interval: daily
+
+  - package-ecosystem: docker
+    directory: /projects/roughtime
+    schedule:
+      interval: daily
+
+  - package-ecosystem: docker
+    directory: /projects/rtpproxy
+    schedule:
+      interval: daily
+
+  - package-ecosystem: docker
+    directory: /projects/ruby
+    schedule:
+      interval: daily
+
+  - package-ecosystem: docker
+    directory: /projects/runc
+    schedule:
+      interval: daily
+
+  - package-ecosystem: docker
+    directory: /projects/rust-brotli
+    schedule:
+      interval: daily
+
+  - package-ecosystem: docker
+    directory: /projects/rust-coreutils
+    schedule:
+      interval: daily
+
+  - package-ecosystem: docker
+    directory: /projects/rust-lexical
+    schedule:
+      interval: daily
+
+  - package-ecosystem: docker
+    directory: /projects/rust-regex
+    schedule:
+      interval: daily
+
+  - package-ecosystem: docker
+    directory: /projects/rust-semver-parser
+    schedule:
+      interval: daily
+
+  - package-ecosystem: docker
+    directory: /projects/rustls
+    schedule:
+      interval: daily
+
+  - package-ecosystem: docker
+    directory: /projects/rxjava
+    schedule:
+      interval: daily
+
+  - package-ecosystem: docker
+    directory: /projects/ryu
+    schedule:
+      interval: daily
+
+  - package-ecosystem: docker
+    directory: /projects/s2geometry
+    schedule:
+      interval: daily
+
+  - package-ecosystem: docker
+    directory: /projects/s2opc
+    schedule:
+      interval: daily
+
+  - package-ecosystem: docker
+    directory: /projects/sacremoses
+    schedule:
+      interval: daily
+
+  - package-ecosystem: docker
+    directory: /projects/samba
+    schedule:
+      interval: daily
+
+  - package-ecosystem: docker
+    directory: /projects/scapy
+    schedule:
+      interval: daily
+
+  - package-ecosystem: docker
+    directory: /projects/scikit-learn
+    schedule:
+      interval: daily
+
+  - package-ecosystem: docker
+    directory: /projects/scipy
+    schedule:
+      interval: daily
+
+  - package-ecosystem: docker
+    directory: /projects/scorecard-web
+    schedule:
+      interval: daily
+
+  - package-ecosystem: docker
+    directory: /projects/scrypt
+    schedule:
+      interval: daily
+
+  - package-ecosystem: docker
+    directory: /projects/selinux
+    schedule:
+      interval: daily
+
+  - package-ecosystem: docker
+    directory: /projects/sentencepiece
+    schedule:
+      interval: daily
+
+  - package-ecosystem: docker
+    directory: /projects/serde-yaml
+    schedule:
+      interval: daily
+
+  - package-ecosystem: docker
+    directory: /projects/serde_json
+    schedule:
+      interval: daily
+
+  - package-ecosystem: docker
+    directory: /projects/serde_urlencoded
+    schedule:
+      interval: daily
+
+  - package-ecosystem: docker
+    directory: /projects/serenity
+    schedule:
+      interval: daily
+
+  - package-ecosystem: docker
+    directory: /projects/servo-core
+    schedule:
+      interval: daily
+
+  - package-ecosystem: docker
+    directory: /projects/servo
+    schedule:
+      interval: daily
+
+  - package-ecosystem: docker
+    directory: /projects/setuptools
+    schedule:
+      interval: daily
+
+  - package-ecosystem: docker
+    directory: /projects/shaderc
+    schedule:
+      interval: daily
+
+  - package-ecosystem: docker
+    directory: /projects/sharp
+    schedule:
+      interval: daily
+
+  - package-ecosystem: docker
+    directory: /projects/sigstore-go
+    schedule:
+      interval: daily
+
+  - package-ecosystem: docker
+    directory: /projects/sigstore-java
+    schedule:
+      interval: daily
+
+  - package-ecosystem: docker
+    directory: /projects/sigstore-python
+    schedule:
+      interval: daily
+
+  - package-ecosystem: docker
+    directory: /projects/sigstore
+    schedule:
+      interval: daily
+
+  - package-ecosystem: docker
+    directory: /projects/simd
+    schedule:
+      interval: daily
+
+  - package-ecosystem: docker
+    directory: /projects/simdjson
+    schedule:
+      interval: daily
+
+  - package-ecosystem: docker
+    directory: /projects/simdutf
+    schedule:
+      interval: daily
+
+  - package-ecosystem: docker
+    directory: /projects/simplejson
+    schedule:
+      interval: daily
+
+  - package-ecosystem: docker
+    directory: /projects/six
+    schedule:
+      interval: daily
+
+  - package-ecosystem: docker
+    directory: /projects/skcms
+    schedule:
+      interval: daily
+
+  - package-ecosystem: docker
+    directory: /projects/sketches-core
+    schedule:
+      interval: daily
+
+  - package-ecosystem: docker
+    directory: /projects/skia
+    schedule:
+      interval: daily
+
+  - package-ecosystem: docker
+    directory: /projects/skipper
+    schedule:
+      interval: daily
+
+  - package-ecosystem: docker
+    directory: /projects/sleuthkit
+    schedule:
+      interval: daily
+
+  - package-ecosystem: docker
+    directory: /projects/slf4j-api
+    schedule:
+      interval: daily
+
+  - package-ecosystem: docker
+    directory: /projects/smart_open
+    schedule:
+      interval: daily
+
+  - package-ecosystem: docker
+    directory: /projects/smt
+    schedule:
+      interval: daily
+
+  - package-ecosystem: docker
+    directory: /projects/snakeyaml
+    schedule:
+      interval: daily
+
+  - package-ecosystem: docker
+    directory: /projects/snappy-java
+    schedule:
+      interval: daily
+
+  - package-ecosystem: docker
+    directory: /projects/snappy
+    schedule:
+      interval: daily
+
+  - package-ecosystem: docker
+    directory: /projects/solidity
+    schedule:
+      interval: daily
+
+  - package-ecosystem: docker
+    directory: /projects/sound-open-firmware
+    schedule:
+      interval: daily
+
+  - package-ecosystem: docker
+    directory: /projects/soupsieve
+    schedule:
+      interval: daily
+
+  - package-ecosystem: docker
+    directory: /projects/spatial4j
+    schedule:
+      interval: daily
+
+  - package-ecosystem: docker
+    directory: /projects/spdk
+    schedule:
+      interval: daily
+
+  - package-ecosystem: docker
+    directory: /projects/spdlog
+    schedule:
+      interval: daily
+
+  - package-ecosystem: docker
+    directory: /projects/spdm-rs
+    schedule:
+      interval: daily
+
+  - package-ecosystem: docker
+    directory: /projects/speex
+    schedule:
+      interval: daily
+
+  - package-ecosystem: docker
+    directory: /projects/spice-usbredir
+    schedule:
+      interval: daily
+
+  - package-ecosystem: docker
+    directory: /projects/spicy
+    schedule:
+      interval: daily
+
+  - package-ecosystem: docker
+    directory: /projects/spidermonkey-ufi
+    schedule:
+      interval: daily
+
+  - package-ecosystem: docker
+    directory: /projects/spidermonkey
+    schedule:
+      interval: daily
+
+  - package-ecosystem: docker
+    directory: /projects/spirv-cross
+    schedule:
+      interval: daily
+
+  - package-ecosystem: docker
+    directory: /projects/spirv-tools
+    schedule:
+      interval: daily
+
+  - package-ecosystem: docker
+    directory: /projects/spotify-json
+    schedule:
+      interval: daily
+
+  - package-ecosystem: docker
+    directory: /projects/spring-amqp
+    schedule:
+      interval: daily
+
+  - package-ecosystem: docker
+    directory: /projects/spring-boot
+    schedule:
+      interval: daily
+
+  - package-ecosystem: docker
+    directory: /projects/spring-cloud-commons
+    schedule:
+      interval: daily
+
+  - package-ecosystem: docker
+    directory: /projects/spring-cloud-config
+    schedule:
+      interval: daily
+
+  - package-ecosystem: docker
+    directory: /projects/spring-cloud-netflix
+    schedule:
+      interval: daily
+
+  - package-ecosystem: docker
+    directory: /projects/spring-cloud-sleuth-brave
+    schedule:
+      interval: daily
+
+  - package-ecosystem: docker
+    directory: /projects/spring-cloud-stream
+    schedule:
+      interval: daily
+
+  - package-ecosystem: docker
+    directory: /projects/spring-data-jpa
+    schedule:
+      interval: daily
+
+  - package-ecosystem: docker
+    directory: /projects/spring-data-keyvalue
+    schedule:
+      interval: daily
+
+  - package-ecosystem: docker
+    directory: /projects/spring-data-mongodb
+    schedule:
+      interval: daily
+
+  - package-ecosystem: docker
+    directory: /projects/spring-data-redis
+    schedule:
+      interval: daily
+
+  - package-ecosystem: docker
+    directory: /projects/spring-framework
+    schedule:
+      interval: daily
+
+  - package-ecosystem: docker
+    directory: /projects/spring-integration
+    schedule:
+      interval: daily
+
+  - package-ecosystem: docker
+    directory: /projects/spring-ldap
+    schedule:
+      interval: daily
+
+  - package-ecosystem: docker
+    directory: /projects/spring-retry
+    schedule:
+      interval: daily
+
+  - package-ecosystem: docker
+    directory: /projects/spring-security
+    schedule:
+      interval: daily
+
+  - package-ecosystem: docker
+    directory: /projects/spring-shell
+    schedule:
+      interval: daily
+
+  - package-ecosystem: docker
+    directory: /projects/spring-webflow
+    schedule:
+      interval: daily
+
+  - package-ecosystem: docker
+    directory: /projects/sql-parser
+    schedule:
+      interval: daily
+
+  - package-ecosystem: docker
+    directory: /projects/sqlalchemy-utils
+    schedule:
+      interval: daily
+
+  - package-ecosystem: docker
+    directory: /projects/sqlalchemy
+    schedule:
+      interval: daily
+
+  - package-ecosystem: docker
+    directory: /projects/sqlalchemy_jsonfield
+    schedule:
+      interval: daily
+
+  - package-ecosystem: docker
+    directory: /projects/sqlite-jdbc
+    schedule:
+      interval: daily
+
+  - package-ecosystem: docker
+    directory: /projects/sqlite3
+    schedule:
+      interval: daily
+
+  - package-ecosystem: docker
+    directory: /projects/sqlparse
+    schedule:
+      interval: daily
+
+  - package-ecosystem: docker
+    directory: /projects/stack_data
+    schedule:
+      interval: daily
+
+  - package-ecosystem: docker
+    directory: /projects/starlark-rust
+    schedule:
+      interval: daily
+
+  - package-ecosystem: docker
+    directory: /projects/starnix-netlink
+    schedule:
+      interval: daily
+
+  - package-ecosystem: docker
+    directory: /projects/stax
+    schedule:
+      interval: daily
+
+  - package-ecosystem: docker
+    directory: /projects/stb
+    schedule:
+      interval: daily
+
+  - package-ecosystem: docker
+    directory: /projects/stringtemplate4
+    schedule:
+      interval: daily
+
+  - package-ecosystem: docker
+    directory: /projects/strongswan
+    schedule:
+      interval: daily
+
+  - package-ecosystem: docker
+    directory: /projects/struts
+    schedule:
+      interval: daily
+
+  - package-ecosystem: docker
+    directory: /projects/sudoers
+    schedule:
+      interval: daily
+
+  - package-ecosystem: docker
+    directory: /projects/suricata
+    schedule:
+      interval: daily
+
+  - package-ecosystem: docker
+    directory: /projects/surrealdb
+    schedule:
+      interval: daily
+
+  - package-ecosystem: docker
+    directory: /projects/swagger-core
+    schedule:
+      interval: daily
+
+  - package-ecosystem: docker
+    directory: /projects/swift-nio
+    schedule:
+      interval: daily
+
+  - package-ecosystem: docker
+    directory: /projects/swift-protobuf
+    schedule:
+      interval: daily
+
+  - package-ecosystem: docker
+    directory: /projects/systemd
+    schedule:
+      interval: daily
+
+  - package-ecosystem: docker
+    directory: /projects/syzkaller
+    schedule:
+      interval: daily
+
+  - package-ecosystem: docker
+    directory: /projects/tablesaw
+    schedule:
+      interval: daily
+
+  - package-ecosystem: docker
+    directory: /projects/tailscale
+    schedule:
+      interval: daily
+
+  - package-ecosystem: docker
+    directory: /projects/tar-rs
+    schedule:
+      interval: daily
+
+  - package-ecosystem: docker
+    directory: /projects/tarantool
+    schedule:
+      interval: daily
+
+  - package-ecosystem: docker
+    directory: /projects/tcmalloc
+    schedule:
+      interval: daily
+
+  - package-ecosystem: docker
+    directory: /projects/td-shim
+    schedule:
+      interval: daily
+
+  - package-ecosystem: docker
+    directory: /projects/tdengine
+    schedule:
+      interval: daily
+
+  - package-ecosystem: docker
+    directory: /projects/teleport
+    schedule:
+      interval: daily
+
+  - package-ecosystem: docker
+    directory: /projects/tendermint
+    schedule:
+      interval: daily
+
+  - package-ecosystem: docker
+    directory: /projects/tensorflow-addons
+    schedule:
+      interval: daily
+
+  - package-ecosystem: docker
+    directory: /projects/tensorflow-py
+    schedule:
+      interval: daily
+
+  - package-ecosystem: docker
+    directory: /projects/tensorflow-serving
+    schedule:
+      interval: daily
+
+  - package-ecosystem: docker
+    directory: /projects/tensorflow
+    schedule:
+      interval: daily
+
+  - package-ecosystem: docker
+    directory: /projects/tesseract-ocr
+    schedule:
+      interval: daily
+
+  - package-ecosystem: docker
+    directory: /projects/textdistance
+    schedule:
+      interval: daily
+
+  - package-ecosystem: docker
+    directory: /projects/textwrap
+    schedule:
+      interval: daily
+
+  - package-ecosystem: docker
+    directory: /projects/threetenbp
+    schedule:
+      interval: daily
+
+  - package-ecosystem: docker
+    directory: /projects/thrift-c_glib
+    schedule:
+      interval: daily
+
+  - package-ecosystem: docker
+    directory: /projects/thrift-cpp
+    schedule:
+      interval: daily
+
+  - package-ecosystem: docker
+    directory: /projects/thrift-go
+    schedule:
+      interval: daily
+
+  - package-ecosystem: docker
+    directory: /projects/thrift-java
+    schedule:
+      interval: daily
+
+  - package-ecosystem: docker
+    directory: /projects/thrift-js
+    schedule:
+      interval: daily
+
+  - package-ecosystem: docker
+    directory: /projects/thrift-py
+    schedule:
+      interval: daily
+
+  - package-ecosystem: docker
+    directory: /projects/thrift-rust
+    schedule:
+      interval: daily
+
+  - package-ecosystem: docker
+    directory: /projects/tidb
+    schedule:
+      interval: daily
+
+  - package-ecosystem: docker
+    directory: /projects/tidy-html5
+    schedule:
+      interval: daily
+
+  - package-ecosystem: docker
+    directory: /projects/time
+    schedule:
+      interval: daily
+
+  - package-ecosystem: docker
+    directory: /projects/timestamp-authority
+    schedule:
+      interval: daily
+
+  - package-ecosystem: docker
+    directory: /projects/tink-cc
+    schedule:
+      interval: daily
+
+  - package-ecosystem: docker
+    directory: /projects/tinycss2
+    schedule:
+      interval: daily
+
+  - package-ecosystem: docker
+    directory: /projects/tinygltf
+    schedule:
+      interval: daily
+
+  - package-ecosystem: docker
+    directory: /projects/tinyobjloader
+    schedule:
+      interval: daily
+
+  - package-ecosystem: docker
+    directory: /projects/tinysparql
+    schedule:
+      interval: daily
+
+  - package-ecosystem: docker
+    directory: /projects/tinyusb
+    schedule:
+      interval: daily
+
+  - package-ecosystem: docker
+    directory: /projects/tinyxml2
+    schedule:
+      interval: daily
+
+  - package-ecosystem: docker
+    directory: /projects/tmux
+    schedule:
+      interval: daily
+
+  - package-ecosystem: docker
+    directory: /projects/tokio
+    schedule:
+      interval: daily
+
+  - package-ecosystem: docker
+    directory: /projects/tomcat
+    schedule:
+      interval: daily
+
+  - package-ecosystem: docker
+    directory: /projects/toml
+    schedule:
+      interval: daily
+
+  - package-ecosystem: docker
+    directory: /projects/toml_edit
+    schedule:
+      interval: daily
+
+  - package-ecosystem: docker
+    directory: /projects/tomli
+    schedule:
+      interval: daily
+
+  - package-ecosystem: docker
+    directory: /projects/tomlkit
+    schedule:
+      interval: daily
+
+  - package-ecosystem: docker
+    directory: /projects/tomlplusplus
+    schedule:
+      interval: daily
+
+  - package-ecosystem: docker
+    directory: /projects/toolbelt
+    schedule:
+      interval: daily
+
+  - package-ecosystem: docker
+    directory: /projects/toolz
+    schedule:
+      interval: daily
+
+  - package-ecosystem: docker
+    directory: /projects/tor
+    schedule:
+      interval: daily
+
+  - package-ecosystem: docker
+    directory: /projects/tpm2-tss
+    schedule:
+      interval: daily
+
+  - package-ecosystem: docker
+    directory: /projects/tpm2
+    schedule:
+      interval: daily
+
+  - package-ecosystem: docker
+    directory: /projects/tqdm
+    schedule:
+      interval: daily
+
+  - package-ecosystem: docker
+    directory: /projects/trafficserver
+    schedule:
+      interval: daily
+
+  - package-ecosystem: docker
+    directory: /projects/tremor
+    schedule:
+      interval: daily
+
+  - package-ecosystem: docker
+    directory: /projects/trust-dns
+    schedule:
+      interval: daily
+
+  - package-ecosystem: docker
+    directory: /projects/tslib
+    schedule:
+      interval: daily
+
+  - package-ecosystem: docker
+    directory: /projects/ttf-parser
+    schedule:
+      interval: daily
+
+  - package-ecosystem: docker
+    directory: /projects/tungstenite-rs
+    schedule:
+      interval: daily
+
+  - package-ecosystem: docker
+    directory: /projects/turf
+    schedule:
+      interval: daily
+
+  - package-ecosystem: npm
+    directory: /projects/turf
+    schedule:
+      interval: daily
+
+  - package-ecosystem: docker
+    directory: /projects/twelve-monkeys
+    schedule:
+      interval: daily
+
+  - package-ecosystem: docker
+    directory: /projects/twitter4j
+    schedule:
+      interval: daily
+
+  - package-ecosystem: docker
+    directory: /projects/typescript-example
+    schedule:
+      interval: daily
+
+  - package-ecosystem: npm
+    directory: /projects/typescript-example
+    schedule:
+      interval: daily
+
+  - package-ecosystem: docker
+    directory: /projects/typescript
+    schedule:
+      interval: daily
+
+  - package-ecosystem: docker
+    directory: /projects/typing_extensions
+    schedule:
+      interval: daily
+
+  - package-ecosystem: docker
+    directory: /projects/typst
+    schedule:
+      interval: daily
+
+  - package-ecosystem: docker
+    directory: /projects/tyrus
+    schedule:
+      interval: daily
+
+  - package-ecosystem: docker
+    directory: /projects/u-boot
+    schedule:
+      interval: daily
+
+  - package-ecosystem: docker
+    directory: /projects/u-root
+    schedule:
+      interval: daily
+
+  - package-ecosystem: docker
+    directory: /projects/ua-parser-js
+    schedule:
+      interval: daily
+
+  - package-ecosystem: docker
+    directory: /projects/uint256
+    schedule:
+      interval: daily
+
+  - package-ecosystem: docker
+    directory: /projects/ujson
+    schedule:
+      interval: daily
+
+  - package-ecosystem: docker
+    directory: /projects/unblob
+    schedule:
+      interval: daily
+
+  - package-ecosystem: docker
+    directory: /projects/unbound
+    schedule:
+      interval: daily
+
+  - package-ecosystem: docker
+    directory: /projects/underscore
+    schedule:
+      interval: daily
+
+  - package-ecosystem: docker
+    directory: /projects/undertow
+    schedule:
+      interval: daily
+
+  - package-ecosystem: docker
+    directory: /projects/unicode-rs
+    schedule:
+      interval: daily
+
+  - package-ecosystem: docker
+    directory: /projects/unicorn
+    schedule:
+      interval: daily
+
+  - package-ecosystem: docker
+    directory: /projects/unirest-java
+    schedule:
+      interval: daily
+
+  - package-ecosystem: docker
+    directory: /projects/unit
+    schedule:
+      interval: daily
+
+  - package-ecosystem: docker
+    directory: /projects/univocity-parsers
+    schedule:
+      interval: daily
+
+  - package-ecosystem: docker
+    directory: /projects/unsafe-libyaml
+    schedule:
+      interval: daily
+
+  - package-ecosystem: docker
+    directory: /projects/upx
+    schedule:
+      interval: daily
+
+  - package-ecosystem: docker
+    directory: /projects/uriparser
+    schedule:
+      interval: daily
+
+  - package-ecosystem: docker
+    directory: /projects/uritemplate
+    schedule:
+      interval: daily
+
+  - package-ecosystem: docker
+    directory: /projects/urlextract
+    schedule:
+      interval: daily
+
+  - package-ecosystem: docker
+    directory: /projects/urllib3
+    schedule:
+      interval: daily
+
+  - package-ecosystem: docker
+    directory: /projects/usbguard
+    schedule:
+      interval: daily
+
+  - package-ecosystem: docker
+    directory: /projects/userver
+    schedule:
+      interval: daily
+
+  - package-ecosystem: docker
+    directory: /projects/usrsctp
+    schedule:
+      interval: daily
+
+  - package-ecosystem: docker
+    directory: /projects/utf8parse
+    schedule:
+      interval: daily
+
+  - package-ecosystem: docker
+    directory: /projects/utf8proc
+    schedule:
+      interval: daily
+
+  - package-ecosystem: docker
+    directory: /projects/util-linux
+    schedule:
+      interval: daily
+
+  - package-ecosystem: docker
+    directory: /projects/uwebsockets
+    schedule:
+      interval: daily
+
+  - package-ecosystem: docker
+    directory: /projects/v8
+    schedule:
+      interval: daily
+
+  - package-ecosystem: docker
+    directory: /projects/validators
+    schedule:
+      interval: daily
+
+  - package-ecosystem: docker
+    directory: /projects/valijson
+    schedule:
+      interval: daily
+
+  - package-ecosystem: docker
+    directory: /projects/varnish
+    schedule:
+      interval: daily
+
+  - package-ecosystem: docker
+    directory: /projects/vitess
+    schedule:
+      interval: daily
+
+  - package-ecosystem: docker
+    directory: /projects/vlc
+    schedule:
+      interval: daily
+
+  - package-ecosystem: docker
+    directory: /projects/volcano
+    schedule:
+      interval: daily
+
+  - package-ecosystem: docker
+    directory: /projects/vorbis
+    schedule:
+      interval: daily
+
+  - package-ecosystem: docker
+    directory: /projects/vtpm-td
+    schedule:
+      interval: daily
+
+  - package-ecosystem: docker
+    directory: /projects/vulkan-loader
+    schedule:
+      interval: daily
+
+  - package-ecosystem: docker
+    directory: /projects/vulnerable-project
+    schedule:
+      interval: daily
+
+  - package-ecosystem: docker
+    directory: /projects/w3lib
+    schedule:
+      interval: daily
+
+  - package-ecosystem: docker
+    directory: /projects/w3m
+    schedule:
+      interval: daily
+
+  - package-ecosystem: docker
+    directory: /projects/wabt
+    schedule:
+      interval: daily
+
+  - package-ecosystem: docker
+    directory: /projects/wamr
+    schedule:
+      interval: daily
+
+  - package-ecosystem: docker
+    directory: /projects/wasm3
+    schedule:
+      interval: daily
+
+  - package-ecosystem: docker
+    directory: /projects/wasmedge
+    schedule:
+      interval: daily
+
+  - package-ecosystem: docker
+    directory: /projects/wasmer
+    schedule:
+      interval: daily
+
+  - package-ecosystem: docker
+    directory: /projects/wasmi
+    schedule:
+      interval: daily
+
+  - package-ecosystem: docker
+    directory: /projects/wasmtime
+    schedule:
+      interval: daily
+
+  - package-ecosystem: docker
+    directory: /projects/wavpack
+    schedule:
+      interval: daily
+
+  - package-ecosystem: docker
+    directory: /projects/wazuh
+    schedule:
+      interval: daily
+
+  - package-ecosystem: docker
+    directory: /projects/websocket-client
+    schedule:
+      interval: daily
+
+  - package-ecosystem: docker
+    directory: /projects/websockets
+    schedule:
+      interval: daily
+
+  - package-ecosystem: docker
+    directory: /projects/wget
+    schedule:
+      interval: daily
+
+  - package-ecosystem: docker
+    directory: /projects/wget2
+    schedule:
+      interval: daily
+
+  - package-ecosystem: docker
+    directory: /projects/wheel
+    schedule:
+      interval: daily
+
+  - package-ecosystem: docker
+    directory: /projects/wireshark
+    schedule:
+      interval: daily
+
+  - package-ecosystem: docker
+    directory: /projects/woff2
+    schedule:
+      interval: daily
+
+  - package-ecosystem: docker
+    directory: /projects/wolfboot
+    schedule:
+      interval: daily
+
+  - package-ecosystem: docker
+    directory: /projects/wolfmqtt
+    schedule:
+      interval: daily
+
+  - package-ecosystem: docker
+    directory: /projects/wolfssh
+    schedule:
+      interval: daily
+
+  - package-ecosystem: docker
+    directory: /projects/wolfssl
+    schedule:
+      interval: daily
+
+  - package-ecosystem: docker
+    directory: /projects/wolftpm
+    schedule:
+      interval: daily
+
+  - package-ecosystem: docker
+    directory: /projects/woodstox
+    schedule:
+      interval: daily
+
+  - package-ecosystem: docker
+    directory: /projects/wpantund
+    schedule:
+      interval: daily
+
+  - package-ecosystem: docker
+    directory: /projects/wt
+    schedule:
+      interval: daily
+
+  - package-ecosystem: docker
+    directory: /projects/wtforms
+    schedule:
+      interval: daily
+
+  - package-ecosystem: docker
+    directory: /projects/wuffs
+    schedule:
+      interval: daily
+
+  - package-ecosystem: docker
+    directory: /projects/wxwidgets
+    schedule:
+      interval: daily
+
+  - package-ecosystem: docker
+    directory: /projects/xen
+    schedule:
+      interval: daily
+
+  - package-ecosystem: docker
+    directory: /projects/xerces-c
+    schedule:
+      interval: daily
+
+  - package-ecosystem: docker
+    directory: /projects/xerces
+    schedule:
+      interval: daily
+
+  - package-ecosystem: docker
+    directory: /projects/xlrd
+    schedule:
+      interval: daily
+
+  - package-ecosystem: docker
+    directory: /projects/xlsxwriter
+    schedule:
+      interval: daily
+
+  - package-ecosystem: docker
+    directory: /projects/xmlbeans
+    schedule:
+      interval: daily
+
+  - package-ecosystem: docker
+    directory: /projects/xmldom
+    schedule:
+      interval: daily
+
+  - package-ecosystem: docker
+    directory: /projects/xmlpull
+    schedule:
+      interval: daily
+
+  - package-ecosystem: docker
+    directory: /projects/xmlsec
+    schedule:
+      interval: daily
+
+  - package-ecosystem: docker
+    directory: /projects/xmltodict
+    schedule:
+      interval: daily
+
+  - package-ecosystem: docker
+    directory: /projects/xmlunit
+    schedule:
+      interval: daily
+
+  - package-ecosystem: docker
+    directory: /projects/xnio-api
+    schedule:
+      interval: daily
+
+  - package-ecosystem: docker
+    directory: /projects/xnnpack
+    schedule:
+      interval: daily
+
+  - package-ecosystem: docker
+    directory: /projects/xnu
+    schedule:
+      interval: daily
+
+  - package-ecosystem: docker
+    directory: /projects/xpdf
+    schedule:
+      interval: daily
+
+  - package-ecosystem: docker
+    directory: /projects/xs
+    schedule:
+      interval: daily
+
+  - package-ecosystem: docker
+    directory: /projects/xstream
+    schedule:
+      interval: daily
+
+  - package-ecosystem: docker
+    directory: /projects/xvid
+    schedule:
+      interval: daily
+
+  - package-ecosystem: docker
+    directory: /projects/xz-java
+    schedule:
+      interval: daily
+
+  - package-ecosystem: docker
+    directory: /projects/xz
+    schedule:
+      interval: daily
+
+  - package-ecosystem: docker
+    directory: /projects/yajl-ruby
+    schedule:
+      interval: daily
+
+  - package-ecosystem: docker
+    directory: /projects/yaml-cpp
+    schedule:
+      interval: daily
+
+  - package-ecosystem: docker
+    directory: /projects/yamlbeans
+    schedule:
+      interval: daily
+
+  - package-ecosystem: docker
+    directory: /projects/yara
+    schedule:
+      interval: daily
+
+  - package-ecosystem: docker
+    directory: /projects/yarl
+    schedule:
+      interval: daily
+
+  - package-ecosystem: docker
+    directory: /projects/ygot
+    schedule:
+      interval: daily
+
+  - package-ecosystem: docker
+    directory: /projects/yoga
+    schedule:
+      interval: daily
+
+  - package-ecosystem: docker
+    directory: /projects/yyjson
+    schedule:
+      interval: daily
+
+  - package-ecosystem: docker
+    directory: /projects/zeek
+    schedule:
+      interval: daily
+
+  - package-ecosystem: docker
+    directory: /projects/zenoh
+    schedule:
+      interval: daily
+
+  - package-ecosystem: docker
+    directory: /projects/zip-rs
+    schedule:
+      interval: daily
+
+  - package-ecosystem: docker
+    directory: /projects/zip
+    schedule:
+      interval: daily
+
+  - package-ecosystem: docker
+    directory: /projects/zip4j
+    schedule:
+      interval: daily
+
+  - package-ecosystem: docker
+    directory: /projects/zipp
+    schedule:
+      interval: daily
+
+  - package-ecosystem: docker
+    directory: /projects/zlib-ng
+    schedule:
+      interval: daily
+
+  - package-ecosystem: docker
+    directory: /projects/zlib
+    schedule:
+      interval: daily
+
+  - package-ecosystem: docker
+    directory: /projects/znc
+    schedule:
+      interval: daily
+
+  - package-ecosystem: docker
+    directory: /projects/zookeeper
+    schedule:
+      interval: daily
+
+  - package-ecosystem: docker
+    directory: /projects/zopfli
+    schedule:
+      interval: daily
+
+  - package-ecosystem: docker
+    directory: /projects/zstd-safe
+    schedule:
+      interval: daily
+
+  - package-ecosystem: docker
+    directory: /projects/zstd
+    schedule:
+      interval: daily
+
+  - package-ecosystem: docker
+    directory: /projects/zt-zip
+    schedule:
+      interval: daily
+
+  - package-ecosystem: docker
+    directory: /projects/zxing
+    schedule:
+      interval: daily
+
+  - package-ecosystem: docker
+    directory: /projects/zydis
+    schedule:
+      interval: daily
+
+  - package-ecosystem: npm
+    directory: /tools/vscode-extension
+    schedule:
+      interval: daily
+
+  - package-ecosystem: maven
+    directory: /projects/apache-axis2/axis-axis2-java-core-fuzzer
+    schedule:
+      interval: daily
+
+  - package-ecosystem: maven
+    directory: /projects/apache-commons-bcel
+    schedule:
+      interval: daily
+
+  - package-ecosystem: maven
+    directory: /projects/apache-commons-beanutils
+    schedule:
+      interval: daily
+
+  - package-ecosystem: maven
+    directory: /projects/apache-commons-fileupload/project-parent
+    schedule:
+      interval: daily
+
+  - package-ecosystem: maven
+    directory: /projects/apache-commons-text/project-parent
+    schedule:
+      interval: daily
+
+  - package-ecosystem: maven
+    directory: /projects/apache-cxf/project-parent
+    schedule:
+      interval: daily
+
+  - package-ecosystem: maven
+    directory: /projects/apache-poi
+    schedule:
+      interval: daily
+
+  - package-ecosystem: maven
+    directory: /projects/apache-tika/project-parent
+    schedule:
+      interval: daily
+
+  - package-ecosystem: maven
+    directory: /projects/aspectj
+    schedule:
+      interval: daily
+
+  - package-ecosystem: maven
+    directory: /projects/async-http-client/project-parent
+    schedule:
+      interval: daily
+
+  - package-ecosystem: maven
+    directory: /projects/avro/project-parent
+    schedule:
+      interval: daily
+
+  - package-ecosystem: maven
+    directory: /projects/calcite/project-parent
+    schedule:
+      interval: daily
+
+  - package-ecosystem: maven
+    directory: /projects/cglib
+    schedule:
+      interval: daily
+
+  - package-ecosystem: maven
+    directory: /projects/closure-compiler/project-parent
+    schedule:
+      interval: daily
+
+  - package-ecosystem: maven
+    directory: /projects/eclipse-equinox/equinox-fuzzer
+    schedule:
+      interval: daily
+
+  - package-ecosystem: maven
+    directory: /projects/g-auth-library-java/project-parent
+    schedule:
+      interval: daily
+
+  - package-ecosystem: maven
+    directory: /projects/g-http-java-client/project-parent
+    schedule:
+      interval: daily
+
+  - package-ecosystem: maven
+    directory: /projects/gwt
+    schedule:
+      interval: daily
+
+  - package-ecosystem: maven
+    directory: /projects/hadoop/project-parent
+    schedule:
+      interval: daily
+
+  - package-ecosystem: maven
+    directory: /projects/hive/project-parent
+    schedule:
+      interval: daily
+
+  - package-ecosystem: maven
+    directory: /projects/htmlunit/htmlunit-fuzzer
+    schedule:
+      interval: daily
+
+  - package-ecosystem: maven
+    directory: /projects/ion-java/project-parent
+    schedule:
+      interval: daily
+
+  - package-ecosystem: maven
+    directory: /projects/itext7/project-parent
+    schedule:
+      interval: daily
+
+  - package-ecosystem: maven
+    directory: /projects/java-jwt/project-parent
+    schedule:
+      interval: daily
+
+  - package-ecosystem: maven
+    directory: /projects/jaxb
+    schedule:
+      interval: daily
+
+  - package-ecosystem: maven
+    directory: /projects/jboss-logging/project-parent
+    schedule:
+      interval: daily
+
+  - package-ecosystem: maven
+    directory: /projects/jetty/project-parent
+    schedule:
+      interval: daily
+
+  - package-ecosystem: maven
+    directory: /projects/jmh
+    schedule:
+      interval: daily
+
+  - package-ecosystem: maven
+    directory: /projects/jopt-simple
+    schedule:
+      interval: daily
+
+  - package-ecosystem: maven
+    directory: /projects/jose4j/project-parent
+    schedule:
+      interval: daily
+
+  - package-ecosystem: maven
+    directory: /projects/jsch/jsch-fuzzer
+    schedule:
+      interval: daily
+
+  - package-ecosystem: maven
+    directory: /projects/json-flattener/project-parent
+    schedule:
+      interval: daily
+
+  - package-ecosystem: maven
+    directory: /projects/json-simple/project-parent
+    schedule:
+      interval: daily
+
+  - package-ecosystem: maven
+    directory: /projects/jsonpath
+    schedule:
+      interval: daily
+
+  - package-ecosystem: maven
+    directory: /projects/jsqlparser/project-parent
+    schedule:
+      interval: daily
+
+  - package-ecosystem: maven
+    directory: /projects/jstl-api/jstl-api-fuzzer
+    schedule:
+      interval: daily
+
+  - package-ecosystem: maven
+    directory: /projects/maven
+    schedule:
+      interval: daily
+
+  - package-ecosystem: maven
+    directory: /projects/mvel/project-parent
+    schedule:
+      interval: daily
+
+  - package-ecosystem: maven
+    directory: /projects/netty
+    schedule:
+      interval: daily
+
+  - package-ecosystem: maven
+    directory: /projects/nimbus-jwt/nimbus-jwt-fuzzer
+    schedule:
+      interval: daily
+
+  - package-ecosystem: maven
+    directory: /projects/okhttp
+    schedule:
+      interval: daily
+
+  - package-ecosystem: maven
+    directory: /projects/opencensus-java/project-parent
+    schedule:
+      interval: daily
+
+  - package-ecosystem: maven
+    directory: /projects/opencsv/project-parent
+    schedule:
+      interval: daily
+
+  - package-ecosystem: maven
+    directory: /projects/pdfbox/project-parent
+    schedule:
+      interval: daily
+
+  - package-ecosystem: maven
+    directory: /projects/presto/project-parent
+    schedule:
+      interval: daily
+
+  - package-ecosystem: maven
+    directory: /projects/qdox/project-parent
+    schedule:
+      interval: daily
+
+  - package-ecosystem: maven
+    directory: /projects/reload4j
+    schedule:
+      interval: daily
+
+  - package-ecosystem: maven
+    directory: /projects/rhino
+    schedule:
+      interval: daily
+
+  - package-ecosystem: maven
+    directory: /projects/rxjava
+    schedule:
+      interval: daily
+
+  - package-ecosystem: maven
+    directory: /projects/spring-amqp/project-parent
+    schedule:
+      interval: daily
+
+  - package-ecosystem: maven
+    directory: /projects/spring-cloud-config
+    schedule:
+      interval: daily
+
+  - package-ecosystem: maven
+    directory: /projects/spring-cloud-netflix
+    schedule:
+      interval: daily
+
+  - package-ecosystem: maven
+    directory: /projects/stax/stax-fuzzer
+    schedule:
+      interval: daily
+
+  - package-ecosystem: maven
+    directory: /projects/struts/struts2-fuzzer
+    schedule:
+      interval: daily
+
+  - package-ecosystem: maven
+    directory: /projects/tablesaw/project-parent
+    schedule:
+      interval: daily
+
+  - package-ecosystem: maven
+    directory: /projects/univocity-parsers/project-parent
+    schedule:
+      interval: daily
+
+  - package-ecosystem: maven
+    directory: /projects/xnio-api/xnio-fuzzer
+    schedule:
+      interval: daily
+
+  - package-ecosystem: maven
+    directory: /projects/yamlbeans/project-parent
+    schedule:
+      interval: daily
+
+  - package-ecosystem: maven
+    directory: /projects/zt-zip/project-parent
+    schedule:
+      interval: daily
